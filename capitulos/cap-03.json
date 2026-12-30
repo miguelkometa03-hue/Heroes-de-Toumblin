@@ -1,0 +1,877 @@
+{
+ "titulo": "03 · Nadie llama",
+ "formato": "h",
+ "musicas": [],
+ "planos": [
+  {
+   "quien": "NARRADOR",
+   "texto": "Dimitri llevaba cuarenta y tres días en el Hospital Psiquiátrico Los Álamos y había aprendido tres cosas.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La primera: las pastillas se esconden debajo de la lengua y se escupen en el sanitario cuando nadie mira.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La segunda: la enfermera Rocío sale de la estación a las siete y diez y vuelve a las siete y veinticinco, y en esos quince minutos el pasillo del ala norte queda solo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La tercera: la puerta de servicio del patio trasero se abre desde adentro con una llave que cuelga de un gancho en el cuarto de mantenimiento, y el de mantenimiento almuerza a la una y cuarto y nunca cierra el cuarto con llave.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Nadie le preguntó nunca cómo había aprendido esas tres cosas. Él las tenía en la cabeza como se tienen los números de una lotería que no se va a jugar.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "En la sala común, a las cuatro de la tarde, ponían televisión. Dimitri se sentaba en la silla del rincón, la que tenía una pata más corta, y miraba la pantalla sin mirarla.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "A su lado, un paciente llamado Fabián repetía la misma frase cada cuatro minutos: el agua está fría, el agua está fría. Dimitri contaba. Cuatro minutos exactos.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Se lo había dicho a la doctora y la doctora había escrito algo en su libreta.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTORA",
+   "texto": "Muy bien, Dimitri",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Le había dicho la doctora",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTORA",
+   "texto": ". Eso es estar atento.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dimitri no estaba atento. Estaba aburrido. Era distinto.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Esa tarde, en la televisión, pasaron un noticiero. Hablaron de un pueblo, de una finca, de unos trabajadores muertos. Dijeron \"presuntos\" tres veces. Dijeron que la investigación avanzaba.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Pasaron a la sección de deportes. Dimitri cambió de canal con el control que no era suyo y siguió mirando.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "A las seis y media vino la cena: arroz, una arepa, un vaso de agua. Dimitri comió la arepa, dejó el arroz y guardó el vaso debajo de la cama. No sabía por qué. Lo guardó.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "A las siete menos cuarto salió al patio a fumar, porque a esa hora dejaban fumar a los que se portaban bien, y Dimitri se portaba bien.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El patio era un cuadrado de cemento con una reja alta y un cielo del color de una moneda vieja. Había dos pacientes más, fumando en silencio.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Uno de ellos, un hombre de sesenta años que llevaba allí desde antes de que Dimitri naciera, lo miró un rato.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "PACIENTE",
+   "texto": "Tú no estás loco",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Le dijo el hombre. Dimitri se encogió de hombros.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "PACIENTE",
+   "texto": "Yo tampoco",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo el hombre",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "PACIENTE",
+   "texto": ". Pero hay que quedarse.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dimitri terminó el cigarrillo, lo apagó en el piso y se fue.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El jueves a las siete y diez, Rocío salió de la estación. Dimitri lo vio desde la puerta de la sala común. Contó hasta veinte. Cruzó el pasillo descalzo, con las pantuflas en la mano, y entró al baño de visitas.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Cerró la puerta. Respiró. Y se volvió invisible.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "No fue un estallido de luz. Fue como si alguien le bajara el volumen al cuerpo: primero la piel, después la ropa, después las uñas.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "En el espejo del baño quedó el reflejo de una puerta, de un lavamanos, de un azulejo roto. Nada de Dimitri.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "En el piso, sin embargo, seguía el sonido de su respiración y el olor de su cuerpo, que era el olor de cuarenta y tres días de hospital: jabón barato, sudor y una pizca de amoníaco.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Abrió la puerta con cuidado. Las bisagras chirriaron. Se quedó quieto un segundo, esperando pasos. No llegaron. Salió al pasillo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Caminó pegado a la pared. Los pisos del hospital eran de un vinilo que crujía en un punto exacto, el tercero desde la puerta del baño, y Dimitri lo sabía y lo saltó. Pasó por la estación vacía.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Vio la libreta de Rocío abierta, con un bolígrafo encima. Vio un plato con galletas.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Tomó una galleta y se la comió de un bocado, y la galleta se hizo invisible en su boca mientras la masticaba, y eso a Dimitri le pareció gracioso.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Llegó al pasillo del ala norte. Al fondo estaba la puerta de servicio. Y en el pasillo del ala norte, sentado en una silla de ruedas, estaba Fabián.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El agua está fría, dijo Fabián.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dimitri se detuvo. Fabián miraba hacia la puerta de servicio. Tenía la cabeza ladeada y los ojos abiertos, y parecía estar mirando a Dimitri, aunque no podía verlo. O podía. A veces los locos ven.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dimitri esperó. Fabián repitió la frase. La repitió otra vez. Y a la tercera, algo en su cara cambió, y giró la cabeza hacia el otro lado, y empezó a mirar la pared.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dimitri pasó por al lado. Le pasó tan cerca que sintió el calor de la silla. Abrió la puerta de servicio. Las bisagras sonaron más fuerte de lo que él esperaba. Se quedó quieto. Nadie vino. Salió al patio trasero.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El patio trasero era un rectángulo de cemento con un tanque de agua, una manguera enroscada y una puerta metálica que daba a la calle. La puerta metálica tenía un candado.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El cuarto de mantenimiento estaba a la izquierda, con la puerta entreabierta.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El de mantenimiento se había ido a almorzar a la una y cuarto y eran las siete y veinte de la noche, pero la puerta seguía entreabierta, porque el de mantenimiento era un hombre descuidado.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dimitri entró. La llave estaba en el gancho. La tomó. Salió. Abrió el candado. El candado se abrió con un chasquido que en ese patio sonó como un disparo. Dimitri empujó la puerta.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La calle estaba oscura y olía a gasolina y a comida frita. Un perro ladró en algún patio.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dimitri salió, cerró la puerta detrás de sí y volvió a ser visible cuando llegó a la esquina, porque la invisibilidad le costaba atención y en la calle abierta necesitaba atención para otras cosas.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Tenía las pantuflas en la mano. Se las puso. Caminó veinte cuadras. No sabía hacia dónde. No le importaba.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "En el bolsillo del pantalón del hospital llevaba la galleta que no se había comido y un pedazo de papel con un número de teléfono que no era suyo y que había copiado de la libreta de Rocío la semana anterior, por si acaso.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "A las nueve de la noche llegó a un barrio que no conocía: casas bajas, calles sin andén, un taller de motos con la luz prendida y una tienda de esquina con la reja a medio bajar.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La tienda estaba abierta. Adentro había un hombre gordo viendo televisión y una nevera con gaseosas y un estante con pan y enlatados. Dimitri se paró en la puerta. Miró.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Contó los pasos que había entre la puerta y el estante de pan: cinco. Contó los pasos entre el estante y la nevera: tres. Miró al hombre gordo. El hombre gordo miraba el televisor y no lo miraba a él.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dimitri se volvió invisible.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Entró. El piso de la tienda era de baldosa y crujía. Caminó por el borde, donde había una alfombra. Llegó al estante. Tomó una bolsa de pan, un paquete de salchichas y una botella de agua.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La bolsa de pan se le hizo invisible en la mano, pero solo mientras la apretaba contra el pecho; cuando la separó un poco, el borde de la bolsa apareció flotando en el aire como una aleta.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El hombre gordo levantó la vista.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "TENDERO",
+   "texto": "¿Quién está ahí?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dimitri apretó la bolsa contra el pecho. El hombre gordo se paró. Miró hacia el estante. No vio nada. Se rascó la barriga. Volvió a sentarse.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dimitri salió. En la puerta, la reja a medio bajar le pegó en el hombro y sonó. El hombre gordo gritó algo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dimitri ya estaba en la calle, corriendo, con la bolsa de pan apretada contra el pecho y el corazón golpeándole las costillas.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Corrió dos cuadras. Se metió en un callejón. Se sentó en el piso, contra la pared, y se comió el pan. Desde el callejón se veía la calle de atrás.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "En la calle de atrás había una casa de dos pisos, con un portón metálico y un antejardín con matas. En el antejardín había cuatro personas: un hombre, una mujer y dos niños. Y frente a ellos, tres hombres.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Los tres hombres no estaban armados. No les hacía falta.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Uno de ellos, el más alto, tenía una cicatriz que le bajaba desde la ceja hasta la mandíbula y una gema en el dorso de la mano izquierda que brillaba como un vidrio mojado.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Otro, más joven, tenía la gema en la muñeca y la mostraba sin pudor, como quien muestra un reloj. El tercero no mostraba gema; tenía las manos en los bolsillos y silbaba.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El de la cicatriz habló. Dimitri no oyó las palabras, pero vio el gesto: la mano abierta, la palma hacia arriba, como quien pide algo que ya es suyo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El hombre de la casa dijo algo. La mujer se llevó a los niños detrás de ella. El de la cicatriz levantó la mano izquierda. Y el portón metálico se dobló.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "No se rompió. Se dobló, como se dobla una hoja de papel cuando la aprietas entre los dedos, y quedó con una muesca en el centro, y el hombre de la casa dio un paso atrás y la mujer se agarró de su brazo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El de la cicatriz volvió a hablar. El hombre de la casa asintió. La mujer empezó a llorar.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "En la ventana del segundo piso de la casa de al lado, una mujer miraba con el celular en la mano. Dimitri la vio. La vio marcar. La vio llevarse el celular a la oreja. La vio esperar. La vio colgar.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La vio volver a marcar. La vio colgar otra vez. Y después la vio bajar la persiana.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El de la cicatriz entró a la casa. El joven de la muñeca se quedó en el antejardín, mirando a los niños. El de las manos en los bolsillos seguía silbando.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dimitri terminó el pan. Se lamió los dedos. Y se quedó mirando.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "No sintió rabia. No sintió miedo por la familia. Sintió una curiosidad tranquila, como quien mira un documental de animales. Le interesó el portón doblado. Le interesó el brillo de la gema en la mano del hombre.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Le interesó que la mujer de la ventana hubiera bajado la persiana.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Y entonces el de la cicatriz salió de la casa, se paró en el antejardín, y miró hacia el callejón. Dimitri se quedó quieto.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El hombre ladeó la cabeza. Olfateó, o algo parecido. Caminó hasta la esquina. Dimitri estaba a diez metros, sentado contra la pared, invisible, con el corazón golpeándole otra vez. El hombre se detuvo. Miró el callejón.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Miró el aire.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE DE LA CICATRIZ",
+   "texto": "Hay alguien",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo. El joven de la muñeca se acercó. Los dos miraron el callejón.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "JOVEN DE LA MUÑECA",
+   "texto": "No hay nadie",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo el joven.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El de la cicatriz frunció el ceño. Dio un paso más. Dimitri contuvo la respiración. El hombre estaba a cinco metros. Podía oler el sudor de Dimitri. Podía oír su corazón.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Podía sentir el calor de su cuerpo en el aire frío. Y entonces, a dos cuadras, sonó una sirena.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Los dos hombres giraron la cabeza. La sirena se acercó. Se acercó. Y pasó de largo, por la avenida, hacia el otro lado del barrio, y se perdió.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El de la cicatriz escupió en el piso.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE DE LA CICATRIZ",
+   "texto": "Vámonos",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo. Y se fueron. Los tres. Caminando, sin apuro. El portón quedó doblado. La familia quedó adentro. La mujer de la ventana no volvió a subir la persiana.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dimitri esperó diez minutos. Después se levantó, salió del callejón y caminó en dirección contraria. En la esquina había un teléfono público. Se detuvo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Sacó el papel con el número que había copiado de la libreta de Rocío. Lo miró un rato. Y lo volvió a guardar.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  }
+ ]
+}

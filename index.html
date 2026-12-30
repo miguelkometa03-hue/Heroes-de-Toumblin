@@ -36,6 +36,10 @@ small{color:var(--s)}
 
 <div class="editor">
 <section>
+  <select id="capitulo" class="ancho"><option value="">Abrir un capítulo…</option></select>
+</section>
+
+<section>
   <input id="titulo" class="ancho" placeholder="Título del capítulo (ej. 01 · ...)">
   <div class="fila">
     <select id="formato"><option value="h">Horizontal (YouTube)</option><option value="v">Vertical (celular)</option></select>
@@ -236,6 +240,20 @@ function pintar(){
   guardarAuto();
 }
 
+/* Cada capítulo guarda su propio trabajo en el navegador; al cambiar no se pierde nada. */
+const pedir=(modo,f)=>bd.then(db=>new Promise((ok,no)=>{const t=db.transaction('p',modo),r=f(t.objectStore('p'));t.oncomplete=()=>ok(r.result);t.onerror=()=>no(t.error)}));
+for(let n=1;n<=10;n++){const id=String(n).padStart(2,'0');$('capitulo').append(el('option',{value:id},'Capítulo '+n))}
+$('capitulo').onchange=async e=>{
+  const id=e.target.value;e.target.value='';if(!id)return;
+  parar();clearTimeout(espera);
+  try{
+    if(P.planos.length)await pedir('readwrite',a=>a.put(P,P.cap||'suelto'));
+    let d=await pedir('readonly',a=>a.get(id));
+    if(!d){const r=await fetch(`capitulos/cap-${id}.json`);if(!r.ok)throw 0;d=await r.json();d.musicas=P.musicas;d.formato=P.formato}
+    d.cap=id;P=d;pintar();tamano();estado('Capítulo '+ +id+' abierto');
+  }catch{estado('No se pudo abrir. Entra por la dirección web del estudio o usa «Abrir copia»')}
+};
+
 $('titulo').oninput=e=>{P.titulo=e.target.value;guardarAuto()};
 $('formato').onchange=e=>{P.formato=e.target.value;parar();tamano();guardarAuto()};
 $('mas').onclick=()=>{P.planos.push(nuevoPlano());pintar()};
@@ -278,7 +296,7 @@ $('abrir').onchange=async e=>{
 $('html').onclick=()=>{
   const c=document.documentElement.cloneNode(true);
   c.querySelector('#estudio').remove();
-  for(const s of ['#planos','#canciones','#estado small'])c.querySelector(s).textContent='';
+  for(const s of ['#planos','#canciones','#estado small','#capitulo'])c.querySelector(s).textContent='';
   c.querySelector('#datos').textContent=JSON.stringify(P).replace(/</g,'\\u003c');
   c.querySelector('title').textContent=P.titulo||'Héroes de Toumblin';
   bajar(new Blob(['<!DOCTYPE html>\n'+c.outerHTML],{type:'text/html'}),nombreArchivo()+'.html');

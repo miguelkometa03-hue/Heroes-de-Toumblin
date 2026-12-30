@@ -1,0 +1,1477 @@
+{
+ "titulo": "05 · La vereda",
+ "formato": "h",
+ "musicas": [],
+ "planos": [
+  {
+   "quien": "NARRADOR",
+   "texto": "El bus lo dejó en el cruce a las siete y cuarenta de la mañana, y desde el cruce hasta la vereda había cuarenta minutos por un camino de tierra que el invierno había dejado con dos surcos hondos y un charco de lodo del color del café con leche.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Super Kid caminó. Llevaba botas, pantalón de dril, una camisa de manga larga y, cruzada a la espalda con una correa, la vara. Iba solo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "En el bolsillo del pecho llevaba una carpeta doblada en dos y un celular con la batería al sesenta por ciento y una aplicación de grabación en la pantalla de inicio.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Cuando llegó a la vereda, un perro flaco le salió al paso y no ladró. Solo lo miró. Lo dejó pasar.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Eso le gustó a Super Kid, porque los perros de las veredas donde pasa algo raro se esconden, y los que no se esconden es porque no han aprendido a tener miedo todavía.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La vereda tenía dieciocho casas, una escuela de dos salones, una cancha de fútbol sin arcos y una iglesia con el techo de zinc remendado.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "En la puerta de la iglesia había una camioneta blanca con las llantas llenas de barro. En la puerta de la camioneta había cuatro hombres con fusil.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Super Kid se detuvo a veinte metros. Se limpió las botas en el pasto. Se acomodó la correa. Y siguió caminando, con las manos afuera, sin apuro, como quien va a comprar pan.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El primero de los hombres se levantó el fusil.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE ARMADO",
+   "texto": "Siga, siga. ¿Quién es?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Me llamo Julián. Vengo de parte de la Defensoría y de la mesa de la vereda.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE ARMADO",
+   "texto": "¿Y la orden?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "No hay orden. Hay una solicitud.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El hombre lo miró de arriba abajo. Le miró la vara.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE ARMADO",
+   "texto": "¿Y eso?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Es una vara.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE ARMADO",
+   "texto": "¿Para qué?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Para cuando no sirve hablar.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El hombre se rio. Bajó el fusil. Le hizo un gesto con la cabeza hacia la escuela.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE ARMADO",
+   "texto": "Está en el salón. El que está hablando.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "En el salón de la escuela había dieciocho sillas y veinte personas. Nueve estaban sentadas. Once estaban de pie.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "En el tablero, con tiza, alguien había escrito tres columnas: Nombres. Fechas. Valores. Debajo de Valores había una cifra subrayada dos veces.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "En la silla del maestro, con el sombrero sobre las rodillas, estaba un hombre de unos cincuenta años, flaco, con la cara partida en dos por una cicatriz vieja que le bajaba desde el ojo hasta la mandíbula.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "No llevaba fusil. Llevaba una camisa de cuadros y un reloj de oro. A su lado, de pie, había un muchacho de veintitantos con un chaleco de táctico y una pistola en el cinto.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El hombre del sombrero levantó la vista cuando entró Super Kid.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE DEL SOMBRERO",
+   "texto": "¿Y usted quién es?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "El que va a pedir que suelten al hijo de doña Nubia.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Silencio. Uno de los que estaban de pie se movió. El hombre del sombrero lo detuvo con la mano sin mirarlo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE DEL SOMBRERO",
+   "texto": "¿Y por qué se lo soltaría?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Porque se llama Cristian, tiene dieciséis años y lleva nueve días en un cuarto sin luz. Y porque usted no es un secuestrador. Usted cobra un impuesto. Los que cobran impuestos no secuestran: cobran.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Y para cobrar no necesita al muchacho adentro.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El hombre del sombrero se quedó mirándolo un rato largo. Después sonrió, y la cicatriz se le estiró como una cuerda.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE DEL SOMBRERO",
+   "texto": "Usted es de los que leen.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Leo mucho.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE DEL SOMBRERO",
+   "texto": "¿Y qué leyó?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Leí la resolución 45 del 2018. Leí la sentencia de la Corte sobre los pagos al piso.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Y leí un informe de la Defensoría que dice que en esta vereda hubo once desapariciones entre enero y septiembre y ninguna investigación abierta.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Super Kid se acercó, sin apuro",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": ". No le leí por irrespeto. Le leí porque usted cobra, y para cobrar le conviene que la vereda esté tranquila. Si el muchacho aparece muerto, la vereda se alborota. Si aparece vivo, la vereda paga y sigue.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE DEL SOMBRERO",
+   "texto": "¿Y si me da la gana que no sea así?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Entonces le toca explicarle a la vereda por qué. Y la vereda tiene tía en el pueblo, prima en la ciudad y una emisora que le gusta a todo el mundo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El hombre del sombrero se rio. Fue una risa corta. Se paró. Se puso el sombrero.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE DEL SOMBRERO",
+   "texto": "Usted es un muchacho.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Sí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE DEL SOMBRERO",
+   "texto": "¿Cuántos años tiene?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Dieciocho.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE DEL SOMBRERO",
+   "texto": "¿Y no tiene miedo?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Tengo miedo. Pero el miedo no me sirve para negociar. Me sirve para correr. Y correr no me sirve a mí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El hombre del sombrero se acercó a él. Se le paró a un palmo. Lo miró de arriba abajo, como se mira un caballo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE DEL SOMBRERO",
+   "texto": "¿Y si lo pongo a usted también en el cuarto?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Tendría dos problemas. El primero: yo tengo hora de regreso y alguien que me espera. El segundo: yo también tengo número, y mi número no está en ninguna lista suya.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El hombre frunció el ceño.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE DEL SOMBRERO",
+   "texto": "¿Qué número?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Super Kid se tocó el pecho, en el esternón, como si buscara un punto que no tenía.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Me lo inventé.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El hombre del sombrero lo miró un segundo más de lo necesario. Después se giró hacia el muchacho del chaleco.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE DEL SOMBRERO",
+   "texto": "Que lo suelten. Y que se vaya con él.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MUCHACHO DEL CHALECO",
+   "texto": "¿Con él?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE DEL SOMBRERO",
+   "texto": "Con él.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Salieron de la vereda a las once y cuarto, los dos, por el camino de tierra. Cristian tenía las manos sucias y la cara de alguien que ha estado nueve días mirando una pared. Caminaba despacio y no hablaba.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "A los veinte minutos, detrás de un recodo, aparecieron dos hombres con fusil. No eran los de la vereda. Eran otros. Tenían la cara cubierta y el pantalón de camuflado.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ENCAPUCHADO 1",
+   "texto": "¡Al piso!",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Super Kid se paró. Se llevó el bastón a la espalda y la mano derecha al centro.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Cristian",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": ". Súbete a la peña. No bajes hasta que te llame.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Cristian no entendió. Después entendió. Subió. El primero de los hombres disparó al aire. El segundo empezó a rodearlo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Super Kid no sacó la vara. Esperó. La mano en el mango.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Fue el segundo el que se le vino encima. Super Kid se corrió un paso, le pegó con el codo en el antebrazo, le torció la muñeca y el fusil cayó al barro.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El hombre se agachó a buscarlo y Super Kid le puso la bota en la espalda y lo empujó. El primero disparó. Super Kid ya estaba detrás de un tronco.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "No tengo nada contra ustedes",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": ". Voy con el muchacho y sigo camino. No vi caras. No vi placas.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ENCAPUCHADO 1",
+   "texto": "¡Salga!",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "¿Para qué? Si salgo, me disparan y quedo ahí. Y ustedes quedan con un muerto de la Defensoría en el camino y con la orden de captura encima. Yo no quiero eso. Ustedes tampoco.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El primero disparó otra vez. La bala le pasó a un palmo de la cabeza. Super Kid no se movió. Y entonces fue cuando lo sintió.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "No fue el disparo. Fue el hombre: el primero, el del fusil. Se movió. Se movió de una manera que Super Kid no pudo leer, un desplazamiento corto, raro, como si el aire le hubiera hecho un hueco.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Y en menos de un segundo estaba del otro lado del tronco. Super Kid giró. Sacó la vara. El hombre lo agarró del brazo. Apretó.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Apretó más de lo que un brazo puede apretar.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Super Kid sintió el hueso crujir, un chispazo blanco en el codo, y la vara se le fue de la mano. Cayó de rodillas en el barro.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El hombre lo soltó. Levantó el fusil y le apuntó a la cabeza.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ENCAPUCHADO 1",
+   "texto": "Ahora sí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "No disparó.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Porque en la peña, arriba, Cristian había empezado a gritar, y el grito rebotó en la montaña, y el segundo de los hombres, el del barro, miró hacia arriba y vio al muchacho gritando, y después miró al otro, y dijo:",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ENCAPUCHADO 2",
+   "texto": "Vámonos.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ENCAPUCHADO 1",
+   "texto": "¿Y el de la Defensoría?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ENCAPUCHADO 2",
+   "texto": "Déjelo. No vio nada.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ENCAPUCHADO 1",
+   "texto": "Vio todo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ENCAPUCHADO 2",
+   "texto": "Déjelo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El primero bajó el fusil. Le escupió el barro a los pies. Se fue con el otro.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Super Kid se quedó de rodillas un rato. Tenía el brazo izquierdo mal. Lo movió. Lo movió otra vez. Le respondió. Lo volvió a mover. Le dolió como si tuviera una aguja adentro, pero respondía.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Se levantó. Recogió la vara. Le sacó el barro. Subió a la peña.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Cristian estaba sentado con las rodillas contra el pecho. Se le había ido el grito. Ahora estaba temblando.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CRISTIAN",
+   "texto": "No me dejaron bajar.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Hiciste bien.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CRISTIAN",
+   "texto": "¿Y si le hubieran pegado un tiro?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "No me lo pegaron.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CRISTIAN",
+   "texto": "¿Y si le hubiera pegado un tiro?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Super Kid lo miró. Se sentó al lado. Se limpió las manos en el pantalón.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Entonces habrías bajado después.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Bajaron juntos. Llegaron al cruce a las dos y diez. Super Kid lo dejó en la casa de una señora que tenía un teléfono fijo, y le dio veinte mil pesos para el bus.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "A la señora le dijo que el niño estaba bien y que llamara a la Defensoría el lunes y que pidiera por él. La señora le preguntó el nombre.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Julián.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SEÑORA",
+   "texto": "¿Julián qué?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Solo Julián.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Esa noche, en un cuarto prestado en el pueblo, Super Kid se sentó en la cama con el brazo izquierdo sobre una almohada y el celular en la mano derecha.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Abrió la aplicación de grabación. Escuchó cuarenta segundos. La voz del hombre del sombrero diciendo que lo suelten. La suya diciendo yo también tengo número.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Cerró la aplicación.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Abrió un documento en blanco. Escribió la fecha, la vereda, la hora. Escribió Cristian, 16 años, liberado. Escribió once desapariciones, cero investigaciones. Escribió la policía no llegó. Escribió el jueves no llegó.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Se quedó mirando la última línea. La borró. Escribió: faltó la ley.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Se recostó. Se miró el brazo. Se acordó de la mano del hombre, del apretón, del hueso crujir. Se acordó del desplazamiento raro, del hueco en el aire.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Se acordó de que no supo leerlo. Escribió otra línea: no alcancé. Y se durmió con el celular en la mano.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "A trescientos kilómetros de ahí, en un barrio de Bogotá que tenía las calles sin andén y las casas pegadas unas a otras, un hombre de cuarenta años se lavaba las manos en el lavadero del patio de una obra.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Se llamaba Canjur. Los de la obra le decían Can. Llevaba once años en el país y diez en el mismo oficio.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Empezó cargando bultos en una ferretería de la calle 13, siguió como oficial de obra, y ahora tenía dos cuadrillas, un taller de metalmecánica, un camión y un contrato con una constructora que le pagaba a treinta días y le pagaba bien.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "En la obra lo querían. Los muchachos le decían Can y le pedían consejos de cosas que no eran de obra, y él les daba consejos de cosas que no eran de obra, y casi siempre les servían.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "A la señora de la tienda de la esquina le había arreglado la nevera y no le había cobrado.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Al técnico que lo ayudaba le había prestado tres millones para las calcomanías de la moto, y el técnico se los había pagado en ocho meses, y esa semana le había llevado una torta de la mamá.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La gente le llevaba tortas a Can.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Ese martes estaba cerrando un vaciado. Tenía catorce hombres en el andamio y una caneca de agua fría en la camioneta. A las seis y media sonó el celular.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": "¿Aló?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La voz del otro lado era joven y dudaba.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "TRAY",
+   "texto": "Me llamo Tray",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "TRAY",
+   "texto": ". Me dieron este número.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Canjur dejó el trapo sobre la llave.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": "¿La niña del internado?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "TRAY",
+   "texto": "Sí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": "¿Estás en el pueblo?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "TRAY",
+   "texto": "En la terminal.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Se quedó callado un segundo. Miró el andamio. Miró a los muchachos.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": "No te muevas.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Colgó. Se guardó el celular. Se limpió las manos otra vez, despacio, como si le sobrara el tiempo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "TÉCNICO",
+   "texto": "Can",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo el técnico desde el andamio",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "TÉCNICO",
+   "texto": ". ¿Nos quedamos con el vaciado?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Canjur se colgó la chaqueta.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": "Terminen ustedes. Yo paso mañana.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "TÉCNICO",
+   "texto": "¿Y el maestro?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": "El maestro lo llamo yo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Se subió a la camioneta. Arrancó. Antes de salir, le hizo un gesto al técnico con la mano, sin bajar la ventana: ya vuelvo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El técnico lo vio irse. Le pareció raro. Canjur no se iba nunca antes de terminar.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "En la camioneta, Canjur manejó diez cuadras con la cara seria. Después, en un semáforo, se rio por lo bajo, una risa corta y cansada, como cuando alguien te debe una plata desde hace mucho y por fin aparece.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": "¿Y ahora sí, mija?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo, para nadie",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": ". ¿Ahora sí qué?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Aceleró.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  }
+ ]
+}

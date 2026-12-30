@@ -6,6 +6,7 @@ Historia de suspenso, acción, ciencia ficción, poderes y superhéroes.
 
 Funciona desde el celular, sin instalar nada.
 
+0. Elige un capítulo en **Abrir un capítulo** (del 1 al 10), o crea uno nuevo.
 1. Pega el guion (`NOMBRE: texto`, una línea por viñeta).
 2. Sube imágenes y voces nombradas con el número de la viñeta, y la música.
 3. Toca **Ver**, ajusta, y crea el **video** o el **HTML** del capítulo.

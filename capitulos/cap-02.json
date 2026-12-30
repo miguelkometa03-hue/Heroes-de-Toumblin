@@ -1,0 +1,1117 @@
+{
+ "titulo": "02 · Cinco minutos",
+ "formato": "h",
+ "musicas": [],
+ "planos": [
+  {
+   "quien": "NARRADOR",
+   "texto": "El internado tenía dos horas de estudio antes del desayuno, y Tray nunca se dormía en ellas.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "A las cinco ya estaba despierta, con la cobija doblada en tres y el uniforme puesto, mirando por la ventana cómo la neblina bajaba del cerro y se pegaba al muro del patio como si alguien la hubiera hilado.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "En la cama de al lado, Marcela lloraba dormida. Llevaba once noches haciéndolo. Tray había contado.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Le interesaba el fenómeno: la respiración se le cortaba en un punto exacto, siempre el mismo, y luego venía el quejido, y después el silencio, como si el cuerpo se le olvidara de lo que estaba haciendo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Marcela extrañaba a su mamá. Lo había dicho en el baño, entre risas y lágrimas, a otras tres niñas, y las otras tres la habían abrazado.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Tray había mirado. No había entendido. Lo había archivado.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "A las cinco y media pasaba por el patio con el balde de agua para las materas de la rectora, porque ese era su encargo y ella cumplía los encargos. A esa hora, del otro lado de la reja, llegaba el pan.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El muchacho se llamaba Andrés, tenía dieciocho y trabajaba en la panadería de su tío. Llegaba en una bicicleta con canasto y dejaba las bolsas en el muro, porque a esa hora la portera no abría. La primera vez no le habló.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La segunda tampoco. La tercera, ella estaba en la reja con el balde y él se quedó mirándola, y luego le pasó un panecillo por entre los barrotes, caliente, sin decir nada.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Ella lo tomó. Lo partió. Lo comió. Escribió en su cuaderno de tareas, en la última página, con letra pequeña: pan caliente = bueno.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "A la cuarta vez, él le preguntó el nombre.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "TRAY",
+   "texto": "Tray.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ANDRÉS",
+   "texto": "¿Y eso?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "TRAY",
+   "texto": "Es mi nombre.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ANDRÉS",
+   "texto": "Ah.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Él se rio. A Tray le gustó que se riera. No por lo que sentía, porque no sintió nada especial, sino porque el sonido era agradable y se podía repetir. Como una canción que se aprende sin entender la letra.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Andrés le contó cosas. Que el tío lo tenía trabajando desde los trece. Que la moto era del tío y se la prestaba los domingos.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Que en el pueblo había un billar y un río y una vez, en diciembre, habían quemado un muñeco en la plaza. Tray escuchaba con la barbilla apoyada en el muro y hacía preguntas que a él le parecían raras.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "TRAY",
+   "texto": "¿Por qué lloran las niñas del internado?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ANDRÉS",
+   "texto": "Porque están encerradas, pues.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "TRAY",
+   "texto": "¿Y llorar las saca?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Andrés se quedó callado. Después dijo:",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ANDRÉS",
+   "texto": "Tú eres rara.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "TRAY",
+   "texto": "Sí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ANDRÉS",
+   "texto": "Rara chévere.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Ella aprendió la frase. Rara chévere. La dijo esa noche frente al espejo, en voz baja, para ver cómo sonaba en su boca. En noviembre, Andrés le propuso fugarse.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Lo dijo como quien propone ir al río: sin drama, con las manos en el manubrio. Que él la recogía un martes, a la una de la mañana, por la puerta del depósito. Que ella consiguiera la llave. Que él tenía dónde llevarla.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Tray hizo los cálculos. La puerta del depósito tenía candado, no llave. La llave la tenía la portera colgada de un gancho en la cocina, y la cocina cerraba a las diez.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El patio tenía un reflector con sensor y un perro viejo que dormía junto al tanque. La rectora hacía ronda a la medianoche y a las tres.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "TRAY",
+   "texto": "El martes",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo. Esa noche, en el cuaderno, escribió: Martes. 1:00. Depósito. Salir. Andrés. Debajo, más chiquito: confiar.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El martes robó la llave a las nueve y media, cuando la portera se fue a ver la novela al cuarto de al lado.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La escondió en el bolsillo interno del uniforme, junto a un papel doblado en cuatro que decía un número de teléfono y nada más.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "A la una menos cuarto salió al patio en medias. Contó hasta tres. Cerró los ojos. Y el mundo se detuvo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "No fue un estruendo. Fue como cuando se corta la luz: todo siguió igual y todo dejó de moverse. La neblina se quedó quieta, suspendida, una sábana colgada del aire.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El reflector no barría: era una raya blanca atravesada en el patio. Una gota se quedó pegada a la canilla del tanque sin caer. Un zancudo se quedó a un palmo de su mejilla, ala arriba, ala abajo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Y el perro.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El perro estaba a medio salto. Había saltado hacia ella, con los dientes afuera, y ahora era una estatua fea y quieta. Tray pasó por al lado y lo miró con atención.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Le pareció que el perro, en el fondo, era un perro triste.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Caminó. Le dolían las medias en el pavimento frío, pero no se atrevió a quitárselas. Abrió el candado del depósito con la llave robada. El candado se abrió con un chasquido que en ese silencio sonó como un hueso.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Pasó la cadena. Abrió la puerta. Salió al callejón.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Andrés estaba en la esquina con la moto apagada, apoyado en el muro, mirando el reloj. Tenía la boca abierta a medio bostezo. Una hoja se había quedado en el aire a la altura de su hombro.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Tray se acercó. Lo miró. Le tocó la cara. Estaba tibio. Se subió a la moto detrás de él, le puso las manos en la cintura y esperó. Contó hasta cincuenta.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El mundo arrancó. La hoja cayó. El perro terminó su salto contra la reja del depósito, ladró tres veces, se quedó sin nadie a quien ladrarle y volvió a su tanque. El reflector barrió el patio vacío. La gota cayó.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Andrés se giró, la vio atrás, y sonrió como un niño.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ANDRÉS",
+   "texto": "¿Ya?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "TRAY",
+   "texto": "Ya.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ANDRÉS",
+   "texto": "¿Y cómo hiciste?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "TRAY",
+   "texto": "Corrí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Él la miró un segundo más de lo necesario, como si algo no le cuadrara, y luego arrancó. La moto salió por la carretera con las luces apagadas hasta el primer recodo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Tray tenía una hora por delante en la que no podía usar la gema ni tocar nada con ella. Una hora entera.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Se agarró fuerte de la chaqueta de Andrés y apretó los dientes, porque el frío de la carretera le pegaba en la cara y porque, por primera vez en su vida, no tenía un plan después de las cincuenta.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El pueblo de Andrés quedaba a dos horas. Le prestaron un cuarto atrás de la panadería: un colchón, una silla, un bombillo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La primera noche él le llevó pan y una gaseosa y se sentó en el piso, y ella le preguntó si podía quedarse. Él dijo que sí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La segunda noche él le tomó la mano. Tray lo dejó. Le pareció que era lo que se hacía.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La tercera noche él quiso besarla. Ella lo dejó también. Cerró los ojos y pensó en otra cosa, y cuando él se separó y la miró, esperando algo, ella no supo qué esperaba.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ANDRÉS",
+   "texto": "¿Estás bien?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Preguntó él.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "TRAY",
+   "texto": "Sí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ANDRÉS",
+   "texto": "¿Te gustó?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "TRAY",
+   "texto": "Sí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Él frunció el ceño. Pero no dijo nada.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El problema empezó el sábado, cuando el tío de Andrés supo. El tío era un hombre de cincuenta y dos años con las manos blancas de harina y una opinión firme sobre las muchachas que se aparecen de noche.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Subió al cuarto, vio el colchón con dos cobijas, lo miró a Andrés, la miró a ella y dijo una frase que Tray no entendió pero que Andrés sí, porque se puso rojo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Después Andrés no subió. El domingo tampoco. El lunes, la casera tocó a la puerta a las siete de la mañana.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CASERA",
+   "texto": "¿Tú trabajas?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "TRAY",
+   "texto": "No.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CASERA",
+   "texto": "¿Estudias?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "TRAY",
+   "texto": "No.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CASERA",
+   "texto": "¿Tienes cédula?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "TRAY",
+   "texto": "No.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La mujer se quedó mirándola como se mira una tubería que gotea.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CASERA",
+   "texto": "Tienes hasta el miércoles.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Andrés llegó el martes a las nueve de la noche con la moto apagada y la cara torcida. Se quedó en el marco de la puerta, sin entrar.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ANDRÉS",
+   "texto": "Mi tío me dijo que si te vuelvo a ver, me saca de la panadería y le dice a mi mamá.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Tray lo escuchó. Asintió. Esperó. Él se pasó la mano por la cara.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ANDRÉS",
+   "texto": "Yo te quería, ¿sabes?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ANDRÉS",
+   "texto": ". Yo de verdad.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Tray conocía la respuesta. La había oído en la radio del internado, en las canciones, en las telenovelas que la portera veía con el volumen alto. Era una respuesta de dos palabras y siempre servía.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "TRAY",
+   "texto": "Yo también.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Andrés se quedó mirándola. Y algo en su cara se apagó.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ANDRÉS",
+   "texto": "Mentirosa",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo. Se fue. La moto arrancó y el ruido se perdió por la calle.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Tray se quedó sentada en el colchón, con las manos en las rodillas. Pensó en levantarse. No se levantó. Revisó la frase que había dicho. Yo también. Estaba bien dicha. Era la correcta.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "No entendía por qué no había funcionado. En el bolsillo del uniforme, doblado en cuatro, seguía el papel con el número de teléfono.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El miércoles la casera le abrió la puerta y le entregó una bolsa de plástico con dos panes y una naranja.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CASERA",
+   "texto": "Vete con Dios, mija.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Tray caminó veinte cuadras hasta la terminal. Se sentó en una banca de metal, con la bolsa entre los pies, y sacó la plata del bolsillo: dos mil quinientos pesos en monedas y un billete arrugado. Contó. Volvió a contar.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Le alcanzaba para un pasaje corto y para nada más.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "En la banca de al lado, una señora le ofreció un tinto de una botella térmica. Tray dijo que no. La señora insistió. Tray lo tomó y lo bebió, y le pareció amargo y bueno.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Vio a la gente llorar en la terminal. Dos mujeres se abrazaban junto a un bus. Un muchacho le gritaba a un conductor. Una niña se le había perdido a alguien y lloraba con la boca abierta.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Tray los miraba y no sentía nada, y le pareció extraño, y le pareció que a la gente le parecía extraño también, porque las dos mujeres se le habían quedado mirando un rato y luego habían dejado de mirarla.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Se acarició el esternón. Ahí, debajo de la piel, tenía un punto duro del tamaño de una uña que se enfriaba más que el resto cuando hacía frío.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Sacó el papel del bolsillo. Estaba arrugado, con la tinta corrida en una esquina, pero el número se leía.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Lo había escrito una mujer que la visitaba una vez al año en el internado, que firmaba papeles y se iba, y que una vez, al despedirse, le había dicho: Si algún día pasa algo, llamas a este número. Preguntas por Canjur.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Tray no sabía qué era algo. Ahora creía saberlo. Se levantó. Buscó un teléfono público en la pared, contó las monedas y las puso una por una. Marcó.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Un hombre contestó a la cuarta timbrada. Tenía la voz cansada y un ruido de fondo, como de taller.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": "¿Aló?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Tray abrió la boca. Pensó en las palabras. Había muchas y ninguna servía.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "TRAY",
+   "texto": "Me llamo Tray",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "TRAY",
+   "texto": ". Me dieron este número.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El hombre no contestó de inmediato. Se oyó un trapo, o una herramienta, que se dejaba sobre una mesa.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": "¿La niña del internado?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "TRAY",
+   "texto": "Sí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": "¿Estás en el pueblo?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "TRAY",
+   "texto": "En la terminal.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": "No te muevas.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Y colgó.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  }
+ ]
+}

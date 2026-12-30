@@ -1,0 +1,1927 @@
+{
+ "titulo": "06 · El que vio",
+ "formato": "h",
+ "musicas": [],
+ "planos": [
+  {
+   "quien": "NARRADOR",
+   "texto": "Beto bajó del monte a las once de la mañana del sábado, con la niña a cuestas y el antebrazo izquierdo vendado con una camisa vieja que se había arrancado él mismo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La niña se llamaba Yuliana, tenía siete años y no había dicho una palabra en tres días. Caminaba sola, eso sí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Se agarraba del pantalón de Beto cuando el camino se ponía angosto y lo soltaba cuando se ponía ancho, y en las dos veces que se soltó, Beto se dio cuenta de que era ella la que decidía, no él.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Llegaron a San Pedrito a la una.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "San Pedrito era un municipio de veinte mil habitantes con una plaza, una iglesia, una alcaldía con las puertas abiertas y un puesto de salud con dos enfermeras y un médico que iba los miércoles.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Beto conocía a la tía de Yuliana. Trabajaba en la galería, en el pasillo de las verduras, y se llamaba Rosalba. Beto la encontró a las dos y media, entre costales de papa, y le puso la niña adelante sin decir nada.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Rosalba miró a la niña. Miró a Beto. Le miró el brazo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ROSALBA",
+   "texto": "¿Y la mamá?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "No sé.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ROSALBA",
+   "texto": "¿Y el papá?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "No sé.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ROSALBA",
+   "texto": "¿Y tú?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "Yo sí sé.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Rosalba se agachó, agarró a la niña de los hombros y le habló bajito. La niña la miró y después le puso la cara en el pecho. Rosalba la abrazó y le hizo un gesto a Beto con la cabeza: espérese ahí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Beto esperó. Se sentó en una canastilla volteada.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Cuando Rosalba volvió, ya sin la niña, le preguntó qué había pasado. Beto se lo contó en cuatro frases. Rosalba se llevó la mano a la boca y después se la quitó y le dijo:",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ROSALBA",
+   "texto": "Vaya a la personería.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "¿Para qué?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ROSALBA",
+   "texto": "Para que quede.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "¿Queda?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ROSALBA",
+   "texto": "No queda. Pero si no queda, después dicen que nunca fue.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La personería quedaba al lado de la alcaldía, en un segundo piso con escalera de cemento y un aviso de Atención al ciudadano: 8 a.m. a 12 m. y 2 p.m. a 5 p.m. Beto llegó a las tres y diez.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Lo atendió una muchacha de unos veinticinco años con un chaleco azul y una carpeta llena de papeles. Beto se sentó. Le contó. La muchacha escribió.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MUCHACHA DE LA PERSONERÍA",
+   "texto": "¿Cuántos eran?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "Ocho. Y uno que no bajó.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MUCHACHA DE LA PERSONERÍA",
+   "texto": "¿Armas?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "Fusiles.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MUCHACHA DE LA PERSONERÍA",
+   "texto": "¿Se identificaron?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "No.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MUCHACHA DE LA PERSONERÍA",
+   "texto": "¿Placas del vehículo?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "No tenía.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MUCHACHA DE LA PERSONERÍA",
+   "texto": "¿Cuántos muertos?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "Siete. Y el Viejo Anselmo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MUCHACHA DE LA PERSONERÍA",
+   "texto": "¿Ocho?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "Siete y el Viejo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La muchacha levantó la vista. Beto la miró de vuelta. Ella volvió a escribir.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MUCHACHA DE LA PERSONERÍA",
+   "texto": "¿Y usted cómo se llama?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "Beto.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MUCHACHA DE LA PERSONERÍA",
+   "texto": "¿Beto qué?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Beto se quedó callado. Pensó. Después dijo:",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "Beto Ríos.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La muchacha escribió Beto Ríos y no preguntó por la cédula, y Beto se dio cuenta de que no le había preguntado por la cédula porque la carpeta ya tenía demasiadas cosas y porque ella tenía veinticinco años y estaba sola en un segundo piso un sábado a las tres de la tarde.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MUCHACHA DE LA PERSONERÍA",
+   "texto": "¿Y lo del brazo?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "Me rozó una bala.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MUCHACHA DE LA PERSONERÍA",
+   "texto": "¿Lo vio un médico?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "No.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MUCHACHA DE LA PERSONERÍA",
+   "texto": "Vaya al puesto de salud. Que le hagan la historia clínica. Sin historia clínica no hay nada.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "¿Y con historia clínica sí?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La muchacha se quedó callada un rato. Después cerró la carpeta.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MUCHACHA DE LA PERSONERÍA",
+   "texto": "Con historia clínica es un expediente",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MUCHACHA DE LA PERSONERÍA",
+   "texto": ". No es lo mismo que un resultado.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El puesto de salud estaba cerrado. La enfermera que estaba de turno lo atendió de todos modos, porque Beto le dijo que venía de la finca y la enfermera había oído algo en la radio el viernes.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Le lavó el brazo con suero. Le puso yodo. Le miró las grietas de la piel y le preguntó qué le había pasado, y Beto dijo que se había raspado con un alambre.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La enfermera no le creyó, pero le puso una gasa y le escribió la historia clínica y le puso un sello.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Mientras le vendaba, Beto miró la piel de su antebrazo. Estaba gris otra vez, con las grietas más finas, como si la loza estuviera cicatrizando.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La enfermera lo miró. Se quedó mirándolo un segundo más de lo necesario.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ENFERMERA",
+   "texto": "¿Eso es una alergia?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "Sí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "ENFERMERA",
+   "texto": "¿Alérgico a qué?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "Al trabajo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La enfermera se rio sin ganas. Terminó la venda.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Beto se quedó en San Pedrito tres días. Durmió en la casa de Rosalba, en una hamaca del patio, y comió lo que Rosalba le dio. El lunes fue a la emisora comunitaria.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La emisora quedaba en la casa de un señor que se llamaba Hernán, que tenía sesenta años y una consola de los ochenta y una voz que se oía en todo el municipio a las seis de la mañana.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Hernán lo escuchó sentado en una silla de mimbre, con un tinto en la mano, sin interrumpir. Cuando Beto terminó, Hernán se quedó callado un rato.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HERNÁN",
+   "texto": "¿Tú sabes que la finca La Esperanza no está en este municipio?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "Sí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HERNÁN",
+   "texto": "Está en el vecino. La emisora de allá es de un primo del alcalde. Yo no puedo meterme con eso.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "No le pido que se meta. Le pido que lo cuente.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HERNÁN",
+   "texto": "Si lo cuento, me quitan la licencia.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "Si no lo cuenta, se muere la gente y a usted no le quitan nada.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Hernán lo miró. Después se rio, una risa seca.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HERNÁN",
+   "texto": "Tú eres jodido, ¿sabes?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "Sí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Hernán se paró. Fue hasta la consola. Encendió el micrófono.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HERNÁN",
+   "texto": "Ven acá. Siéntate.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Le señaló una silla",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HERNÁN",
+   "texto": ". Vas a contarlo tú. Con tus palabras. Yo no digo nada. Yo solo pongo el micrófono.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Beto se sentó. Le tembló la voz al principio. Después no.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Lo contó en dos minutos: la hora, el camión sin placa, los ocho hombres, el noveno de camisa limpia, la caja metálica, el punzón, el corte en el pecho del Viejo Anselmo, el guijarro que el hombre levantó contra la luz como si fuera un reloj.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Al día siguiente, la emisora recibió una llamada de la alcaldía. Al otro, otra del ejército. Al tercero, Hernán le dijo a Beto que se fuera.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HERNÁN",
+   "texto": "No por mí",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo Hernán",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HERNÁN",
+   "texto": ". Por ti. Aquí ya no puedes estar.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "¿Y adónde voy?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Hernán le escribió un nombre en un papel. Un número de teléfono. Lo dobló en cuatro.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HERNÁN",
+   "texto": "Esto es de un muchacho de Bogotá. Está en una colectiva. Lo he oído. Recoge cosas como la tuya y las pone donde se vean.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "¿Y eso sirve?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HERNÁN",
+   "texto": "No sé. Pero lo ponen donde se ve.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Super Kid se llamaba Julián. Tenía dieciocho años.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Estudiaba tercer semestre de Derecho en una universidad pública y trabajaba medio tiempo en una papelería del centro, y los martes y los jueves dictaba un taller de boxeo gratis en la casa de la cultura de un barrio que no aparece en las guías turísticas.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La colectiva se llamaba Mano Abierta y tenía once miembros.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Se reunían en el segundo piso de una casa de barrio en Kennedy, en una sala con tres computadores viejos, un tablero de corcho y un letrero que decía NINGUNA INFORMACIÓN SE PIERDE.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Super Kid llegó a las siete de la noche, con la correa de la vara cruzada al pecho y una bolsa de pan.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "¿Qué hay?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Preguntó.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SOFÍA",
+   "texto": "Hay una cosa",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo una muchacha que se llamaba Sofía",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SOFÍA",
+   "texto": ". Llamó un señor de Córdoba. Dice que un jornalero le contó algo y que quiere hablar con alguien.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "¿Con quién?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SOFÍA",
+   "texto": "Con “el muchacho de la vara”.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Super Kid se quedó quieto un segundo. Después dejó el pan sobre la mesa.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "¿Cuándo?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SOFÍA",
+   "texto": "Está esperando en la terminal. Llegó esta mañana.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Beto estaba sentado en la banca de la terminal con una bolsa de plástico entre los pies. Se había bañado en una pensión de tres mil pesos. Tenía la camisa prestada de Hernán y la venda nueva en el antebrazo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Super Kid se sentó a su lado. No lo saludó con la mano. No le preguntó cómo estaba. Puso una libreta sobre las rodillas y dijo:",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Cuénteme otra vez. Desde el principio.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Beto lo miró.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "¿Usted es el muchacho?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Soy el que va a escucharlo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Beto se rio. Fue una risa cansada.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "Mi nombre no es Beto.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "No importa.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "Sí importa. El que va a contar esto tiene que saber cómo me llamo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "¿Cómo se llama?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "Número doscientos ocho.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Super Kid no se movió. No escribió. No dijo qué. Solo miró a Beto a los ojos, y Beto lo miró de vuelta, y por un segundo Beto se sintió revisado, como si el muchacho estuviera leyendo algo que Beto no había dicho.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Número doscientos ocho",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Repitió Super Kid.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "Sí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "¿Y eso qué es?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "Eso es lo que yo soy.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "¿Y Beto?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "Beto es lo que dicen los papeles.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Super Kid escribió 208 en la libreta.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "¿Y el Viejo?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "El Viejo era el número cuarenta y siete.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "¿Y qué le hicieron?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "Le abrieron el pecho. Le sacaron el número. Se lo llevaron.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Super Kid escribió. Después se quedó con el lápiz en el aire.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "¿Eso se lo llevaron?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "Sí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "¿Y qué era?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Beto se subió la manga. Le mostró el antebrazo. La piel estaba gris, con las grietas finas.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "Esto.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "¿Eso es de usted?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "Sí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "¿Y el número está ahí?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "El número está adentro.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Super Kid miró la piel gris. La venda. Las grietas. Después miró la libreta. Después lo miró a él.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "¿Y cuánta gente tiene número?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Beto se quedó callado un rato largo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "No sé",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": ". Yo no sé quiénes son. Yo sé que somos. Yo sé que el que me atacó sabía mi número antes de verme. Tenía una lista. Sabía que faltaba el doscientos ocho.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Super Kid cerró la libreta.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "¿Le parece si hablamos hasta que salga el bus?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Sí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "¿Y si no sale el bus?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "BETO",
+   "texto": "Entonces hablamos hasta que salga el sol.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Esa noche, en la sala de la colectiva, Super Kid armó el documento.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Lo escribió en un archivo con fuente pequeña y lo tituló CASOS ABIERTOS — VEREDA LA ESPERANZA Y MUNICIPIOS ALEDAÑOS. En la primera página puso la declaración de Beto Ríos (208).",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "En la segunda, un mapa con una cruz roja en la finca y puntos azules en tres municipios. En la tercera, una lista.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Caso 1. Finca La Esperanza. Siete trabajadores muertos. Un herido. Cuatro cuerpos sin identificar. Extracción de objeto desconocido del pecho de un hombre mayor (208/47).",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "No hay placa, no hay capturados, no hay investigación abierta.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Caso 2. Barrio San Antonio, Bogotá. Denuncia verbal de la señora Rosa Elvira M., 58 años. Tres hombres entraron a una casa y doblaron el portón. Ella llamó a la línea de emergencias a las 8:12 p.m. y a las 8:15 p.m.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "No contestó nadie. En la línea 123 no hay registro de las llamadas. La señora bajó la persiana y no volvió a llamar.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Caso 3. Tienda La Esquina, barrio Cundinamarca, Bogotá. Denuncia de un tendero de 60 años: robo de pan, salchichas y una botella de agua. El tendero vio el pan flotando. No hay sospechosos.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Caso 4. Hospital Psiquiátrico Los Álamos, Municipio de La Vega. Fuga reportada de un paciente de 23 años la noche del jueves. El parte dice “fuga voluntaria”. El paciente no tiene antecedentes de violencia.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El parte no dice cómo salió.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Caso 5. Barrio El Prado, Bogotá. Denuncia de una familia: tres hombres cobraron un “impuesto” en su casa. El portón quedó doblado. La familia no ha presentado denuncia formal.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Un vecino vio una de las manos de los hombres “brillar”. Super Kid se quedó mirando la lista. Había cinco casos. Los cinco habían pasado en tres semanas.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Los cinco tenían algo en común, y lo que tenían en común no estaba escrito en ningún parte policial, porque en ningún parte policial aparecía la palabra gema, ni la palabra número, ni la palabra flotando, ni la palabra portón.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Lo que aparecía era: desconocido. Sin identificar. Sin registro. No hay denuncia. No se descarta. Presuntos.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Sofía entró a la sala con un tinto. Vio el documento en la pantalla.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SOFÍA",
+   "texto": "¿Qué es eso?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "La primera parte.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SOFÍA",
+   "texto": "¿De qué?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "De lo que está pasando.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SOFÍA",
+   "texto": "¿Y qué está pasando?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Super Kid se recostó. Se pasó la mano por la cara.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "No sé.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Se quedó mirando la pantalla",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": ". Pero nadie más lo está mirando. Y los que lo están mirando no lo están mirando bien.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Sofía se sentó en la mesa.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SOFÍA",
+   "texto": "¿Y tú qué vas a hacer?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Buscar a la señora de la persiana. Buscar al tendero. Buscar al hospital. Buscar al de la familia.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SOFÍA",
+   "texto": "¿Y eso sirve?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "No sé.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SOFÍA",
+   "texto": "¿Y si no sirve?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Super Kid se levantó. Se colgó la correa de la vara.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Entonces por lo menos habrá alguien que lo vio.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Esa madrugada, en una oficina del norte de Bogotá, un hombre de cincuenta años con suéter gris estaba despierto.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Trabajaba en la tercera pantalla, la de la lista de nombres. Pasaba el mouse por un punto rojo que se había puesto rojo hacía poco. Hizo clic.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Se abrió una ventana con una foto. No era una foto de alta calidad. Era la captura de un video de celular, tomada desde lejos, en una vereda, de un muchacho con una vara cruzada a la espalda y una carpeta en la mano.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Debajo de la foto había un nombre: Julián. 18. Bogotá.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El hombre se quedó mirando la foto un rato largo. Después abrió otra ventana. En la ventana había un mapa de Colombia, y en el mapa había puntos rojos, y el hombre hizo un círculo alrededor de un punto en Córdoba.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Se recostó en la silla.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Ahí está",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo, para nadie",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". El que les va a enseñar a todos que los están buscando.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Se levantó. Apagó las pantallas. Al salir, cerró la puerta con llave.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  }
+ ]
+}

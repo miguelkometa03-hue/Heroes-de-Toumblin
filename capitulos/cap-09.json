@@ -1,0 +1,2537 @@
+{
+ "titulo": "09 · Recolectores",
+ "formato": "h",
+ "musicas": [],
+ "planos": [
+  {
+   "quien": "NARRADOR",
+   "texto": "La oficina del cuarto piso tenía las persianas a media asta y una lámpara de escritorio encendida aunque eran las diez de la mañana.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor llevaba el suéter gris. Siempre el suéter gris. En la mesa tenía tres pantallas, una taza de tinto frío y una carpeta con la palabra RECOLECCIÓN escrita a mano en el lomo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La mujer que entró se llamaba Marta. Tenía cuarenta y cinco años, el pelo recogido en un moño bajo y una libreta de tapas duras que abría siempre por la mitad. Llevaba nueve años trabajando con él.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "No sabía su nombre verdadero. Le decía doctor.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MARTA",
+   "texto": "Desapareció una",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo. El doctor no levantó la vista.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Cuál?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MARTA",
+   "texto": "La del internado. Tray. Número cuatrocientos doce.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Desapareció cómo?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MARTA",
+   "texto": "Se fugó. Hace once días. El internado reportó la fuga al día siguiente. La rectora dijo que se fue con un muchacho.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Marta pasó una página",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MARTA",
+   "texto": ". El muchacho se llama Andrés. Trabaja en una panadería. Ya lo visité.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Y qué dijo?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MARTA",
+   "texto": "Que no sabe nada. Que ella se fue. Que él no la volvió a ver.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor levantó la vista.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Le creyó?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MARTA",
+   "texto": "No.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Por qué?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MARTA",
+   "texto": "Porque cuando uno dice que no sabe nada, lo dice mirando al frente. Él miraba el piso.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor se recostó en la silla. Se pasó la mano por la barbilla.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Y la niña?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MARTA",
+   "texto": "La casera del pueblo donde estaba dice que se fue el miércoles. Que le abrió la puerta y le dio dos panes. Que la niña se fue caminando hacia la terminal.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Y después?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MARTA",
+   "texto": "Después nada.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Marta cerró la libreta",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MARTA",
+   "texto": ". No hay registro. No hay denuncia. No hay nada.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor se quedó callado un rato. Después abrió el cajón de la mesa. Sacó una hoja. En la hoja había una lista de nombres y, al lado, un número.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Cuatrocientos doce",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Leyó",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". Eco de tiempo. Pausa de cinco minutos. Recarga de una hora.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dejó la hoja sobre la mesa",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". ¿Sabe lo que eso significa?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MARTA",
+   "texto": "Que es útil.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Que es útil",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Repitió el doctor",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". Y que está sola.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MARTA",
+   "texto": "¿La buscamos?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor miró la pantalla del mapa. En el mapa había un punto que parpadeaba en Córdoba y otro en Bogotá. No había ningún punto en el internado.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "No",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". Ya sé dónde está.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Levantó el teléfono. Marcó. Esperó.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Aló?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Del otro lado se oyó una voz de hombre, cansada, con ruido de taller de fondo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": "¿Sí?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Canjur. Le habla el doctor.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Silencio.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": "¿Qué quiere?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Nada. Solo confirmar.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor se recostó",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". Tiene a la niña.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Del otro lado hubo una pausa larga. Después el ruido del taller se apagó, como si el hombre hubiera cerrado una puerta.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": "¿Qué niña?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "La del internado. Cuatrocientos doce.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor se pasó la mano por la frente",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". No me diga que no. No me interesa. Solo quiero saber si está bien.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": "Está bien.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Comiendo?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": "Comiendo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Durmiendo?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": "Durmiendo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Bien.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor asintió, aunque el otro no lo veía",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". ¿Le va a enseñar?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": "Le voy a enseñar lo que yo sé.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Y si no quiere aprender?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": "Entonces se va.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor se rio, una risa corta.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Usted siempre igual.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": "Y usted siempre metido.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Es mi trabajo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": "Su trabajo es llevar cuenta.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La voz de Canjur se endureció",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": ". Y la cuenta la lleva desde antes de que yo llegara. No me llame para preguntarme por una niña que usted no ha visto en once días.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "No lo llamé por eso.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": "¿Por qué lo llamó?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor se quedó callado un segundo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Porque usted es el único que me contesta.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Canjur no dijo nada.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Cuídela",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo el doctor",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". Es una de las nuestras.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": "Sé lo que es.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "No. No lo sabe.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor se inclinó hacia adelante",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". Ella no sabe lo que es. Usted tampoco. Nadie sabe lo que es hasta que le toca.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": "¿Y a usted le tocó?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "A mí me tocó hace cuarenta años.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CANJUR",
+   "texto": "¿Y qué aprendió?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Que no se puede confiar en la Reina.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Canjur no contestó.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Buenos días, Canjur.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor colgó. Marta se quedó de pie, con la libreta abierta.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MARTA",
+   "texto": "¿Está bien?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Está bien.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor volvió a la pantalla",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". ¿Qué más tiene?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MARTA",
+   "texto": "Hay dos más.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Dos?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MARTA",
+   "texto": "Uno en Medellín. Un muchacho de veintiséis. Gema de piel. Se está muriendo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Marta pasó una página",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MARTA",
+   "texto": ". Y una señora en Cali. Número seiscientos tres. Gema de temperatura. La están buscando.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Quién la está buscando?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MARTA",
+   "texto": "Los de la Reina.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor se quedó quieto.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Cómo sabe?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MARTA",
+   "texto": "Porque me lo dijo ella.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Marta cerró la libreta",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MARTA",
+   "texto": ". Me llamó anoche. Dijo que la fueron a visitar. Dijo que le preguntaron por su número. Dijo que le dijeron que si no se presentaba en tres días, la iban a presentar ellos.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor se pasó la mano por la cara.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Y qué le dijo usted?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MARTA",
+   "texto": "Que se viniera. Que aquí la recibimos.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Y va a venir?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MARTA",
+   "texto": "Dijo que sí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor asintió despacio.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Mándele plata para el bus. Y un teléfono. Y dígale que no hable con nadie hasta que llegue.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MARTA",
+   "texto": "Ya lo hice.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Bien.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor se levantó",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". ¿Y el de Medellín?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MARTA",
+   "texto": "El de Medellín no quiere venir. Dice que él no se mete con nadie. Dice que él solo quiere que lo dejen morir en paz.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Y la Reina lo va a dejar?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MARTA",
+   "texto": "No sé.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Nadie los deja en paz.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor caminó hasta la ventana",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". Nadie. Eso es lo que no entienden. Creen que porque no hacen nada, no existen. Pero existen. Y el que existe, se cuenta.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MARTA",
+   "texto": "¿Y qué hacemos con él?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor miró por la ventana un rato. En la calle había un hombre vendiendo tinto en un carrito.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Nada",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". Déjelo. Si quiere morirse en paz, que se muera. Pero que sepa que nosotros lo buscamos. Que sepa que hay alguien que lo está contando.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "MARTA",
+   "texto": "¿Y si la Reina lo encuentra primero?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Entonces lo vamos a anotar.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor se giró",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". Y cuando llegue el momento, vamos a decir su nombre. Eso es lo único que podemos hacer.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "A las once y media llegó el primero de la mañana.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Se llamaba Néstor. Vestía camisa de cuadros y pantalón de dril, y traía el maletín que nunca abría. Se sentó en la silla de enfrente sin que se lo pidieran.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "Hay problema",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Cuál?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "El de la vereda. El del sombrero.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Qué pasó?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "Le soltaron al muchacho.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor levantó la vista.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Quién lo soltó?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "Un muchacho de Bogotá. Con una vara.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Néstor se rascó la muñeca, donde tenía la gema",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": ". Fue solo. Entró a la vereda. Habló con el del sombrero. Y el del sombrero lo dejó ir.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Y el del sombrero por qué lo dejó ir?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "No sé.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Néstor se encogió de hombros",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": ". Dicen que el muchacho le dijo algo. Que le habló de la resolución. Que le habló de la Corte. Que le dijo que si el niño aparecía muerto, la vereda se alborotaba.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor se quedó callado un rato. Después sonrió.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Interesante.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "¿Interesante?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "El del sombrero es un cobrador. Los cobradores no negocian con cualquiera.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor se recostó",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". ¿Y el muchacho?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "Se fue. Con el niño.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Y la vara?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "¿Qué vara?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "La que llevaba.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor se inclinó",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". ¿La vio alguien? ¿La tocó alguien?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "No sé.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Néstor frunció el ceño",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": ". ¿Por qué?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Por nada.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor volvió a la pantalla",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". ¿Qué más tiene?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "Lo de la periodista. La de La Línea. Publicó algo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Qué publicó?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "Un artículo. Sobre cinco casos. Sin nombres. Sin nada. Pero publicó.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Y qué dice?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "Dice que hay casos sin explicación. Dice que las víctimas no tienen protección. Dice que las autoridades no investigan.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Y quién la ayudó?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Néstor se quedó callado.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Quién la ayudó, Néstor?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "El muchacho de la vara.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor asintió, despacio.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Bien.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "¿Bien?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Muy bien.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor se levantó",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". Ese muchacho está haciendo el trabajo que yo llevo cuarenta años haciendo, pero sin saber lo que hace.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Caminó hasta la ventana",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". Y eso es útil. Porque mientras él mira para un lado, nosotros miramos para el otro.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "¿Y qué hacemos?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Nada.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor se giró",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". Que siga. Que publique. Que hable. Que se meta.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Sonrió",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". Que se meta hasta que no pueda salir.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "¿Y si se mete demasiado?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Entonces lo ayudamos a salir.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor volvió a la mesa",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". Pero no todavía. Todavía no sabemos qué es.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "¿Qué es?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Un humano con una vara.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor se sentó",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". O algo que se parece a un humano con una vara.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Néstor no entendió. No preguntó.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Algo más?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "Sí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Néstor abrió el maletín, esta vez sí, y sacó una hoja",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": ". Esto llegó anoche. De la Reina.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor tomó la hoja. La leyó.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Es una lista.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "Sí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Con nombres.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "Con números.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Y qué dice?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "Dice que son los que faltan.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Néstor se rascó la muñeca otra vez",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": ". Dice que la Reina los quiere. Dice que si no se presentan, los van a presentar.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor dejó la hoja sobre la mesa.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Cuántos?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "Cuarenta y siete.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor se quedó mirando la hoja un rato largo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Cuarenta y siete",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Repitió",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". Como el Viejo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "¿Qué Viejo?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Nada.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor dobló la hoja en cuatro",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". Dígale a los suyos que no se presenten. Dígale que se vengan para acá. Dígale que aquí hay trabajo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "¿Y si no quieren?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Entonces que se vayan.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor se guardó la hoja en el bolsillo",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". Pero que sepan que si se van, nosotros no los vamos a contar.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Néstor se levantó.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "¿Algo más?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Sí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor levantó la vista",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". El muchacho. El de la vara. ¿Tiene nombre?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "Julián.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Néstor se encogió de hombros",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": ". Pero todos le dicen Super Kid.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor se rio.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Super Kid.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "Sí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "¿Y por qué le dicen así?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": "Porque tiene una vara.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Néstor abrió la puerta",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NÉSTOR",
+   "texto": ". Y porque dicen que pelea bien.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor se quedó solo. Se quedó mirando la puerta un rato. Después miró la hoja doblada en cuatro en su bolsillo. Después miró la pantalla.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "En la pantalla había un punto rojo que parpadeaba en Córdoba y un punto azul que parpadeaba en Kennedy.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El doctor puso el cursor sobre el punto azul. Hizo clic. Se abrió una ventana con una foto. Era la misma foto del televisor: un muchacho con una vara cruzada a la espalda.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Debajo de la foto había un nombre: Julián. 18. Bogotá. El doctor se quedó mirando la foto un rato largo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": "Super Kid",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo, para nadie",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DOCTOR",
+   "texto": ". Qué nombre tan pendejo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Apagó la pantalla.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  }
+ ]
+}

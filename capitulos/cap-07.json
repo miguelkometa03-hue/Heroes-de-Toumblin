@@ -1,0 +1,1367 @@
+{
+ "titulo": "07 · Los que preguntan",
+ "formato": "h",
+ "musicas": [],
+ "planos": [
+  {
+   "quien": "NARRADOR",
+   "texto": "Dimitri despertó a las nueve y media en un apartamento de dos alcobas en el barrio Cedritos, en un edificio con portería y con un aviso en el ascensor que decía Prohibido fumar en zonas comunes.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El apartamento era de una señora que se había ido a España en diciembre y que volvía en marzo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dimitri lo sabía porque la había visto salir con dos maletas, y porque en la nevera había un calendario con la fecha de regreso marcada con plumón rojo, y porque en la mesa del comedor había una carta del administrador que decía viaje de la señora Patricia, ausencia autorizada.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Llevaba veintitrés días viviendo ahí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Se levantó. Se puso la bata de la señora Patricia. Se preparó café en la cafetera de la señora Patricia. Se comió un yogur. Y después, como todas las maanas, ordenó.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Le gustaba ordenar. No era limpiar. Era ordenar.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Ponía los cubiertos en fila, el cuchillo a la izquierda, el tenedor a la derecha, la cuchara encima, y separaba los de postre de los de comer, y separaba los de comer de los de servir, y se quedaba mirando la fila un rato.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Le parecía que así las cosas estaban donde debían estar. En el baño se lavó los dientes con el cepillo de la señora Patricia. Se miró al espejo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DIMITRI",
+   "texto": "Buenos días",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo. Le pareció que estaba bien. El día de Dimitri era sencillo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "A las diez salía. Caminaba hasta la calle de las tiendas, donde había una panadería, una droguería, una papelería y un local de empanadas. Compraba. No pagaba.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Se hacía invisible en la puerta, entraba, tomaba, salía, y a los tres metros volvía a ser visible, porque la invisibilidad costaba atención y en la calle había mucho que atender.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "A las once iba a un centro comercial. En el centro comercial había un balcón con sillas y mesas, en el cuarto piso, y desde ahí se veía la plaza de comidas. Dimitri se sentaba en la silla del rincón y miraba.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Miraba a la gente comer. Miraba a las señoras que pedían dos bandejas para compartir. Miraba a los meseros. Miraba al muchacho que barría.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Le gustaba ver cómo la gente resolvía cosas simples: cómo se agarra un cuchillo, cómo se abre una servilleta, cómo se sienta un niño que no quiere comer.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "A veces, cuando veía a alguien comer algo que le gustaba, se acercaba, se volvía invisible y le tomaba un pedazo del plato. No mucho. Un pedazo. La gente pensaba que se lo había comido y no se acordaba.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Una vez, en el cuarto piso, un hombre se quedó mirando el plato vacío y después miró el de su esposa, y le dijo algo, y la esposa se rio, y el hombre también se rio.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dimitri, invisible, a dos metros, se quedó mirándolos con la boca llena. Le gustó.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "A las dos de la tarde volvía al apartamento. Dormía una hora. Se despertaba, ordenaba otra vez, y a las cinco salía al balcón.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "En el balcón ponía una silla, se sentaba, y miraba el edificio de enfrente.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "En el edificio de enfrente, en el quinto piso, vivía un muchacho que tenía un gato. El muchacho llegaba a las siete. Le daba comida al gato. Se sentaba en el computador. A las nueve cenaba. A las once apagaba la luz.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dimitri lo veía todas las noches. No sabía su nombre. Le parecía que el muchacho era ordenado.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "En su cuaderno —un cuaderno de la señora Patricia, de esos de pastas duras—, Dimitri escribía una sola cosa cada noche: la hora a la que se apagaba la luz.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "19:00. 21:00. 23:00. 19:02. 21:15. 23:00. 18:58. 21:00. 23:10. Le parecía importante.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El miércoles a las once y cuarto, en un cuarto piso de una casa de Kennedy, se estaba armando una reunión.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Sofía puso la mapa en la mesa. La mapa era una impresión grande, en blanco y negro, con las localidades de Bogotá y los municipios aledaños marcados con plumón rojo y azul.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SOFÍA",
+   "texto": "Tenemos tres personas en Córdoba",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SOFÍA",
+   "texto": ". Dos en el Eje. Una en Boyacá. Y acá en Bogotá tenemos cubiertos Kennedy, Bosa, San Antonio y el barrio Cundinamarca.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CHIVO",
+   "texto": "¿Cubiertos cómo?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Preguntó el que estaba al lado de la nevera. Se llamaba Mateo y le decían Chivo, y tenía diecinueve años y una camisa con un gato bordado.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SOFÍA",
+   "texto": "Con esto",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo Sofía, y puso una hoja encima",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SOFÍA",
+   "texto": ". Con la gente. Cada uno tiene un cuaderno y un teléfono y una instrucción.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CHIVO",
+   "texto": "¿Cuál instrucción?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SOFÍA",
+   "texto": "Que anoten.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Chivo se rio.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CHIVO",
+   "texto": "Eso es lo que hacemos todos. Anotar.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SOFÍA",
+   "texto": "Sí. Pero antes anotábamos cuando nos acordábamos. Ahora anotamos siempre.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "En la hoja había una lista de veintitrés nombres y, al lado, una casilla vacía. Algunas casillas estaban marcadas con una X y otras con un círculo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "¿Y las X?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Preguntó Super Kid desde el computador.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SOFÍA",
+   "texto": "Las X son los que ya verifiqué",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo Sofía",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SOFÍA",
+   "texto": ". Y los círculos son los que no.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "¿Y cuántos círculos?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SOFÍA",
+   "texto": "Diecisiete.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Super Kid se pasó la mano por la cara.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Y de los que verificaste, ¿cuántos dijeron algo raro?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SOFÍA",
+   "texto": "Cinco.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "¿Raro cómo?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SOFÍA",
+   "texto": "Raro de que no se puede decir en voz alta.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "En ese momento sonó el timbre de abajo. Chivo bajó. A los dos minutos volvió con dos personas.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La primera era una mujer de unos treinta y dos años, de chaqueta de cuero y pelo recogido, con un morral de periodista y una libreta que se le caía de todos los bolsillos.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Se llamaba Valentina Ríos y trabajaba en un medio digital que se llamaba La Línea. La segunda era un hombre de unos cincuenta, con camisa de manga corta, que se quedó parado en la puerta y no entró.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "VALENTINA",
+   "texto": "El señor es Óscar",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo Valentina",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "VALENTINA",
+   "texto": ". Trabaja en el área de investigaciones de un programa de televisión. No va a entrar todavía. Le va a hacer preguntas desde allá.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Super Kid se levantó.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "¿Y usted qué quiere?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "VALENTINA",
+   "texto": "Yo quiero lo que usted tiene",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo Valentina",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "VALENTINA",
+   "texto": ". Y le traigo lo que yo tengo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Abrió la libreta.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "VALENTINA",
+   "texto": "En septiembre hubo una denuncia en un barrio del sur por robo de objetos personales. Cuarenta y ocho horas después, la misma familia reportó que un portón estaba doblado y que habían visto a tres hombres salir de su casa.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "VALENTINA",
+   "texto": "La denuncia por robo no está en el sistema. La del portón sí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Se pasó una página",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "VALENTINA",
+   "texto": ". En octubre, una señora de un barrio del norte llamó a la línea de emergencias a las ocho y doce de la noche y a las ocho y quince. Ninguna de las dos llamadas aparece en el registro.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "VALENTINA",
+   "texto": "Ella bajó la persiana y no volvió a llamar. La visité el martes. Me dijo que no fue ella.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "¿Que no fue ella?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "VALENTINA",
+   "texto": "Que no fue ella. Que nadie llamó. Que se confundió.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Sofía y Super Kid se miraron.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "¿Y usted le creyó?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "VALENTINA",
+   "texto": "No. Pero no puedo publicarlo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Cerró la libreta",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "VALENTINA",
+   "texto": ". Necesito que alguien entre a la casa y vea el portón. Alguien que no sea periodista y que no tenga que pedir permiso. Necesito que alguien verifique la finca de Córdoba.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "VALENTINA",
+   "texto": "Y necesito que alguien pueda decir en cámara que vio algo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Miró a Super Kid",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "VALENTINA",
+   "texto": ". Me dijeron que usted es el que habla.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "¿Y si no quiero hablar en cámara?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "VALENTINA",
+   "texto": "Entonces habla con el de la camisa de manga corta, que es el que decide si esto sale en el noticiero.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El señor Óscar, en la puerta, asintió una sola vez. Super Kid se quedó callado un rato. Después miró la mapa.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "¿Usted tiene a alguien en Córdoba?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "VALENTINA",
+   "texto": "Tengo a una persona que me debe un favor.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Que me lo presente.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Valentina asintió. Escribió en la libreta y arrancó la hoja.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "VALENTINA",
+   "texto": "¿Y usted qué me da?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Super Kid señaló el computador.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Tengo un archivo con cinco casos. Con nombres, fechas y horas. Sin interpretar. Sin adornos. Lo que aparece es lo que hay.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "VALENTINA",
+   "texto": "¿Me lo manda?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Se lo mando el viernes. Y necesito que usted me diga cuál de los cinco le interesa más. Porque yo no puedo con los cinco.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "VALENTINA",
+   "texto": "¿Por qué no?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Porque soy una persona",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo Super Kid",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": ". Y tengo clase el lunes.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Ese viernes, el medio publicó dos mil palabras.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "El título era largo y aburrido: “Cinco casos sin explicación en tres semanas: lo que dicen las víctimas y lo que dicen los expedientes”.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "No mencionaba la palabra gema. No mencionaba la palabra número. No mencionaba la palabra portón.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Decía “objeto metálico”, “tercera persona con rasgos particulares”, “puerta afectada”, “indicios de manipulación física no convencional”.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Lo leyeron catorce mil personas. En la colectiva, once personas se quedaron en silencio cuando vieron el contador de visitas. Chivo dijo:",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "CHIVO",
+   "texto": "Los expusimos.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Sofía dijo:",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SOFÍA",
+   "texto": "Los pusimos donde se ven.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Super Kid dijo:",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "SUPER KID",
+   "texto": "Que se vean.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Esa misma noche, a las siete de la tarde, Dimitri salió del apartamento de Cedritos a comprar pan. Bajó en el ascensor. Cruzó la calle. Entró a la panadería.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "En la panadería había cuatro personas. Un niño con el celular. Una señora con un bolso. Un viejo que leía el periódico. Y un hombre en la puerta, con camisa de cuadros, que no estaba comprando nada.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dimitri lo vio. No le prestó mucha atención. Tomó el pan. Se acercó al mostrador. Y en la esquina de la panadería, junto a la caja, vio el televisor.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "En el televisor pasaban un noticiero. Pasaban una nota sobre un puerto. Pasaron a la siguiente. Y en la siguiente había una foto de una vereda, un mapa de Córdoba y una cara de un muchacho con una vara a la espalda.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dimitri se quedó mirando la pantalla un rato. Después se giró. El hombre de la camisa de cuadros lo estaba mirando.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Lo miró directo a los ojos. Y no fue un mirar de paso. Fue un mirar de ubicación, como el de alguien que te estaba esperando.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dimitri agarró el pan. Se metió la mano al bolsillo. Se volvió invisible.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "PANADERO",
+   "texto": "¿Y esto?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo el panadero",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "PANADERO",
+   "texto": ". ¿Se le va a llevar el pan?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dimitri salió. Nadie lo siguió. La calle estaba oscura y había dos niños jugando fútbol. Caminó dos cuadras. Después tres. Después volvió a ser visible en la esquina de un semáforo, porque ya no podía más.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Se detuvo. Se apoyó contra un poste. Y sintió una mano en el hombro.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "No era una mano que apretara. Era una mano que se posaba. Y la voz que le habló era tranquila, y venía de un hombre que olía a algo que Dimitri no supo identificar, algo parecido a la tierra mojada.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE DE LA CICATRIZ",
+   "texto": "No te hagas invisible",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dijo la voz",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE DE LA CICATRIZ",
+   "texto": ". Te huelo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dimitri se quedó quieto.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE DE LA CICATRIZ",
+   "texto": "Te huelo desde la panadería. Y antes te olí en un callejón. Y antes te olí en una tienda donde alguien vio pan flotando.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La mano se movió, se posó en la nuca",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE DE LA CICATRIZ",
+   "texto": ". Te huelo cuando estás invisible. Es como si te apagaras de la vista pero siguieras ahí.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dimitri no se movió.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE DE LA CICATRIZ",
+   "texto": "¿Te acuerdas de mí?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dimitri cerró los ojos.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE DE LA CICATRIZ",
+   "texto": "¿Te acuerdas del portón?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "Dimitri abrió la boca. Después la cerró. Después la abrió otra vez.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DIMITRI",
+   "texto": "No.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE DE LA CICATRIZ",
+   "texto": "No importa.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "NARRADOR",
+   "texto": "La mano se retiró",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE DE LA CICATRIZ",
+   "texto": ". Camina. Hay alguien que quiere hablar contigo. No te va a pasar nada.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "DIMITRI",
+   "texto": "¿Por qué?",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  },
+  {
+   "quien": "HOMBRE DE LA CICATRIZ",
+   "texto": "Porque no te quiere matar. Te quiere dar trabajo.",
+   "desc": "",
+   "img": "",
+   "voz": "",
+   "seg": "",
+   "camara": "auto",
+   "musica": ""
+  }
+ ]
+}
