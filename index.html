@@ -1,323 +1,61 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Héroes de Toumblin · Estudio</title>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Los Héroes de Toumblin</title><meta name="theme-color" content="#0c1017">
 <style>
-:root{--f:#0c0d14;--c:#171a26;--t:#eef0f7;--s:#9aa1b8;--a:#f2b134;--b:#2a2f42}
-*{box-sizing:border-box}
-body{margin:0;background:var(--f);color:var(--t);font:15px/1.45 system-ui,sans-serif}
-main{max-width:760px;margin:0 auto;padding:12px 12px 60px}
-h1{font-size:19px;color:var(--a);margin:6px 0 12px}
-canvas{width:100%;max-height:70vh;object-fit:contain;background:#000;border-radius:10px;display:block}
-section,.plano{background:var(--c);border:1px solid var(--b);border-radius:10px;padding:10px;margin-top:10px}
-button,.btn,select,input,textarea{font:inherit;color:var(--t);background:var(--b);border:0;border-radius:8px;padding:9px 11px}
-button,.btn{cursor:pointer;display:inline-block}
-.p{background:var(--a);color:#1a1200;font-weight:700}
-.fila{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
-textarea,.ancho{width:100%}
-input[type=file]{display:none}
-small{color:var(--s)}
-.plano img{width:88px;height:56px;object-fit:cover;border-radius:6px}
-.ok{color:#7ee08a}
-.solo .editor{display:none}
-</style>
-</head>
-<body>
-<main>
-<h1 id="h1">Héroes de Toumblin</h1>
-<canvas id="lienzo" width="1280" height="720"></canvas>
-<div class="fila">
-  <button class="p" id="ver">▶ Ver</button>
-  <button id="parar">■ Parar</button>
-  <span id="estado"><small></small></span>
-</div>
-
-<div class="editor">
-<section>
-  <select id="capitulo" class="ancho"><option value="">Abrir un capítulo…</option></select>
-</section>
-
-<section>
-  <input id="titulo" class="ancho" placeholder="Título del capítulo (ej. 01 · ...)">
-  <div class="fila">
-    <select id="formato"><option value="h">Horizontal (YouTube)</option><option value="v">Vertical (celular)</option></select>
-    <button id="video">⬇ Crear video</button>
-    <button id="html">⬇ Crear HTML</button>
-  </div>
-  <div class="fila">
-    <button id="guardar">Guardar copia</button>
-    <label class="btn">Abrir copia<input type="file" id="abrir" accept=".json"></label>
-    <button id="nuevo">Capítulo nuevo</button>
-  </div>
-</section>
-
-<section>
-  <b>1. Pega el guion</b><br>
-  <small>Una línea por viñeta: <code>NOMBRE: lo que dice</code>. Sin nombre = NARRADOR. Para describir la imagen escribe antes una línea entre [corchetes].</small>
-  <textarea id="guion" rows="6" placeholder="[descripción de la viñeta]&#10;NARRADOR: texto&#10;PERSONAJE: texto"></textarea>
-  <div class="fila"><button class="p" id="crear">Crear viñetas</button></div>
-</section>
-
-<section>
-  <b>2. Sube en bloque</b><br>
-  <small>Nombra cada archivo con el número de la viñeta (1.jpg, 2.mp3…) y se colocan solos.</small>
-  <div class="fila">
-    <label class="btn">Imágenes<input type="file" id="imagenes" accept="image/*" multiple></label>
-    <label class="btn">Voces<input type="file" id="voces" accept="audio/*" multiple></label>
-    <label class="btn">Música<input type="file" id="musica" accept="audio/*" multiple></label>
-  </div>
-  <div id="canciones"></div>
-</section>
-
-<div id="planos"></div>
-<div class="fila"><button id="mas">+ Viñeta</button></div>
-</div>
+:root{--f:#0c1017;--p:#151b25;--p2:#1e2633;--l:#2c3646;--t:#eceff4;--t2:#9ba8b9;--a:#e0a548;--az:#7fb2ff}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0;background:var(--f);color:var(--t);font:16px/1.4 system-ui,Roboto,sans-serif}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}[hidden]{display:none!important}
+h1{font:600 1.55rem/1.15 Georgia,serif;margin:0;text-wrap:balance}h2{margin:22px 0 8px;font:600 1.05rem Georgia,serif;color:var(--a)}
+.hoja{max-width:760px;margin:auto;padding:0 12px 40px}
+.b{display:block;text-align:center;text-decoration:none;color:inherit;background:var(--p2);border:1px solid var(--l);border-radius:10px;padding:12px 14px;font-weight:600}.b.pri{background:var(--a);color:#1a1206;border-color:var(--a)}
+.nav{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}
+.tarjeta,.esc{display:flex;gap:12px;align-items:center;width:100%;text-align:left;text-decoration:none;color:var(--t);background:var(--p);border:1px solid var(--l);border-radius:12px;padding:8px;margin:8px 0}
+.tarjeta img{width:128px;aspect-ratio:16/9;border-radius:8px;flex:none}.tarjeta span,.esc span{min-width:0}.tarjeta b{display:block;color:var(--az);font-size:.82rem}.tarjeta strong{display:block;font:600 1.1rem Georgia,serif}small{color:var(--t2);display:block}
+.esc img{width:96px;aspect-ratio:16/9;border-radius:6px;flex:none}.esc.on{border-color:var(--a)}.esc b{display:block;font-size:.95rem}
+.barra{display:flex;gap:8px;align-items:center;padding:8px}.barra select{flex:1;min-width:0}.campo{width:100%;padding:12px;border-radius:10px;border:1px solid var(--l);background:var(--p)}
+#cap{max-width:960px;margin:auto;padding-bottom:40px}#esc{position:sticky;top:0;z-index:5;background:#000}
+#marco{position:relative}#lz{display:block;width:100%;aspect-ratio:16/9;background:#000}
+#carga{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(4,6,10,.7);color:var(--t2);text-align:center;padding:20px}
+.tr{display:flex;gap:6px;align-items:center;padding:8px;background:var(--p)}.tr .b{padding:9px 12px}#pos{flex:1;min-width:0;accent-color:var(--a);height:28px}#tm{font-size:.74rem;color:var(--t2);font-variant-numeric:tabular-nums;white-space:nowrap}
+#esc:fullscreen{display:flex;flex-direction:column;justify-content:center}#esc:fullscreen #lz{max-height:calc(100vh - 62px);object-fit:contain}
+.tabs{display:flex;border-bottom:1px solid var(--l);margin:4px 8px 0}.tabs button{flex:1;padding:13px 4px;background:none;border:0;border-bottom:3px solid transparent;color:var(--t2);font-weight:600}.tabs button.on{color:var(--t);border-color:var(--a)}
+.pan{padding:10px 12px;display:none}.pan.on{display:block}
+label{display:block;margin:12px 0 6px;color:var(--t2);font-size:.9rem}label.c{display:flex;gap:10px;align-items:center;color:var(--t);font-size:1rem}label.c input{width:22px;height:22px;accent-color:var(--a)}
+input[type=range].r{width:100%;accent-color:var(--a);height:30px}.nota{color:var(--t2);font-size:.88rem}
+progress{width:100%;height:14px;accent-color:var(--a);margin-top:12px}#res{margin-top:12px}
+#mm{width:100%;border-radius:12px;border:1px solid var(--l)}.pin{cursor:pointer}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:8px}figure{margin:0;background:var(--p);border:1px solid var(--l);border-radius:10px;overflow:hidden}figure img{display:block;width:100%;aspect-ratio:16/9}figcaption{padding:8px;font-size:.9rem}
+.caps{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}.caps a{color:var(--az);text-decoration:none;padding:4px 0;background:var(--p2);border-radius:7px;min-width:30px;text-align:center;font-size:.85rem}
+.pj{display:flex;gap:12px;background:var(--p);border:1px solid var(--l);border-radius:12px;padding:10px;margin:8px 0}.pj canvas{width:92px;height:92px;border-radius:10px;background:linear-gradient(#34445c,#1c2636);flex:none}.pj p{margin:3px 0 0;color:var(--t2);font-size:.9rem}
+:focus-visible{outline:2px solid var(--az);outline-offset:2px}
+</style></head><body>
+<div id="inicio" class="hoja"><header style="padding-top:26px"><h1>Los Héroes de Toumblin</h1><small>Toca un capítulo para verlo o descargarlo.</small></header>
+ <div class="nav"><a class="b" href="#mapa">Mapa</a><a class="b" href="#personajes">Personajes</a></div><div id="lista"></div></div>
+<div id="mapa" class="hoja" hidden><div class="barra" style="padding:10px 0"><a class="b" href="#" aria-label="Volver">☰</a><h1>Mapa de la historia</h1></div><div id="mapaC"></div></div>
+<div id="pers" class="hoja" hidden><div class="barra" style="padding:10px 0"><a class="b" href="#" aria-label="Volver">☰</a><h1>Personajes</h1></div><div id="persC"></div></div>
+<main id="cap" hidden>
+ <div class="barra"><a class="b" href="#" aria-label="Volver a la lista">☰</a><select id="sel" class="campo" aria-label="Capítulo"></select></div>
+ <div id="esc"><div id="marco"><canvas id="lz" width="1280" height="720"></canvas><div id="carga">Cargando…</div></div>
+  <div class="tr"><button class="b" id="ant" aria-label="Viñeta anterior">◀</button><button class="b pri" id="play" aria-label="Reproducir">▶</button><button class="b" id="sig" aria-label="Viñeta siguiente">▶▏</button><input type="range" id="pos" min="0" max="1" value="0" aria-label="Posición"><span id="tm">0:00</span><button class="b" id="fs" aria-label="Pantalla completa">⛶</button></div></div>
+ <div class="tabs"><button class="on" data-t="e">Escenas</button><button data-t="s">Voz y sonido</button><button data-t="d">Descargar</button></div>
+ <section class="pan on" id="p-e"><div id="escs"></div></section>
+ <section class="pan" id="p-s">
+  <label class="c"><input type="checkbox" id="oVoz">Narrar con la voz del teléfono</label>
+  <label class="c"><input type="checkbox" id="oMus">Música</label>
+  <label class="c"><input type="checkbox" id="oSub">Subtítulos</label>
+  <label for="vozSel">Voz</label><select id="vozSel" class="campo"></select>
+  <p class="nota" id="sinVoz" hidden>Este navegador no ofrece voces en español. En Android: Ajustes → Texto a voz → descargar español, y abre la página en Chrome.</p>
+  <label for="vel">Velocidad</label><select id="vel" class="campo"><option value="0.85">Lenta</option><option value="1">Normal</option><option value="1.15">Ágil</option><option value="1.3">Rápida</option></select>
+  <label for="vol">Volumen de la música</label><input type="range" class="r" id="vol" min="0" max="0.6" step="0.02">
+ </section>
+ <section class="pan" id="p-d">
+  <label for="parte">Qué descargar</label><select id="parte" class="campo"></select>
+  <label for="cal">Calidad</label><select id="cal" class="campo"><option value="480">480p (pesa menos, más rápido)</option><option value="720">720p</option></select>
+  <label class="c"><input type="checkbox" id="xMus" checked>Con música</label>
+  <label class="c"><input type="checkbox" id="xSub" checked>Con subtítulos</label>
+  <p class="nota">El MP4 lleva imagen, subtítulos y música. La voz del teléfono no se puede grabar dentro del video. Deja la pantalla encendida mientras se crea.</p>
+  <button class="b pri" id="bajar" style="width:100%">Descargar MP4</button><progress id="prog" max="1" value="0" hidden></progress><div id="res"></div>
+ </section>
 </main>
-
-<script id="datos" type="application/json">null</script>
-<script id="motor">
-"use strict";
-const $=id=>document.getElementById(id);
-const fijo=JSON.parse($('datos').textContent);          // lleno solo en los HTML exportados
-let P=fijo||{titulo:'',formato:'h',musicas:[],planos:[]};
-const cv=$('lienzo'),g=cv.getContext('2d');
-let ac,fuentes=[],anim=0,sesion=0;
-const imgs=new Map(),auds=new Map();
-const estado=t=>$('estado').firstChild.textContent=t;
-const audioCtx=()=>ac||(ac=new AudioContext());
-
-function imagen(src){
-  if(!src)return Promise.resolve(null);
-  if(!imgs.has(src))imgs.set(src,new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=src}));
-  return imgs.get(src);
-}
-function audio(src){
-  if(!src)return Promise.resolve(null);
-  if(!auds.has(src))auds.set(src,fetch(src).then(r=>r.arrayBuffer()).then(b=>audioCtx().decodeAudioData(b)).catch(()=>null));
-  return auds.get(src);
-}
-
-/* Duración: manda la voz; sin voz, tiempo de lectura + 2 s. */
-function duracion(p,voz){
-  const base=voz?voz.duration+0.8:p.texto.split(/\s+/).filter(Boolean).length/2.5+2;
-  return Math.max(base,+p.seg||0,2);
-}
-
-function lineas(t,max){
-  const out=[];let l='';
-  for(const w of t.split(/\s+/)){
-    const n=l?l+' '+w:w;
-    if(l&&g.measureText(n).width>max){out.push(l);l=w}else l=n;
-  }
-  if(l)out.push(l);return out;
-}
-const color=n=>{let h=0;for(const c of n)h=(h*31+c.charCodeAt(0))%360;return`hsl(${h} 80% 68%)`};
-
-function dibujar(p,img,k,i){
-  const W=cv.width,H=cv.height;
-  g.fillStyle='#10121b';g.fillRect(0,0,W,H);
-  if(img){
-    let cam=p.camara||'auto';
-    if(cam==='auto')cam=['acercar','derecha','alejar','izquierda'][i%4];
-    let z=1.08,dx=0;
-    if(cam==='acercar')z=1+.14*k;
-    if(cam==='alejar')z=1.14-.14*k;
-    if(cam==='fija')z=1;
-    const e=Math.max(W/img.width,H/img.height)*z,w=img.width*e,h=img.height*e;
-    if(cam==='izquierda')dx=(w-W)/2*(1-2*k);
-    if(cam==='derecha')dx=(w-W)/2*(2*k-1);
-    g.drawImage(img,(W-w)/2+dx,(H-h)/2,w,h);
-  }else{
-    g.fillStyle='#8c93ad';g.font='30px system-ui';g.textAlign='center';
-    lineas(`Viñeta ${i+1}: ${p.desc||'sin imagen todavía'}`,W*.8).forEach((l,n)=>g.fillText(l,W/2,H*.3+n*40));
-  }
-  if(!p.texto)return;
-  const tam=W>H?34:36,alto=tam*1.3;
-  g.font=`${tam}px system-ui`;g.textAlign='center';
-  const todas=lineas(p.texto,W*.86),pags=Math.ceil(todas.length/3);
-  const pag=Math.min(pags-1,Math.floor(k*pags)),ls=todas.slice(pag*3,pag*3+3);
-  const y=H-ls.length*alto-(W>H?40:150);
-  g.fillStyle='rgba(6,7,12,.78)';g.fillRect(W*.04,y-alto,W*.92,(ls.length+1)*alto+14);
-  if(p.quien!=='NARRADOR'){g.fillStyle=color(p.quien);g.font=`bold ${tam*.8}px system-ui`;g.fillText(p.quien,W/2,y-6)}
-  g.fillStyle='#fff';g.font=`${p.quien==='NARRADOR'?'italic ':''}${tam}px system-ui`;
-  ls.forEach((l,n)=>g.fillText(l,W/2,y+(n+.9)*alto));
-}
-
-function tamano(){[cv.width,cv.height]=P.formato==='v'?[720,1280]:[1280,720]}
-
-function parar(){
-  sesion++;cancelAnimationFrame(anim);
-  fuentes.forEach(f=>{try{f.stop()}catch{}});fuentes=[];
-}
-
-async function reproducir(salida){
-  parar();const mia=sesion;
-  if(!P.planos.length){estado('Todavía no hay viñetas');return false}
-  const ctx=audioCtx();await ctx.resume();
-  estado('Preparando…');tamano();
-  const listos=await Promise.all(P.planos.map(async p=>({p,img:await imagen(p.img),voz:await audio(p.voz)})));
-  const pistas=await Promise.all(P.musicas.map(m=>audio(m.src)));
-  if(mia!==sesion)return false;
-  let t=0;for(const x of listos){x.ini=t;x.dur=duracion(x.p,x.voz);t+=x.dur}
-  const total=t,t0=ctx.currentTime+.15;
-  const conectar=n=>{n.connect(ctx.destination);if(salida)n.connect(salida)};
-  const sonar=(buf,cuando,hasta,vol,bucle)=>{
-    const f=ctx.createBufferSource(),v=ctx.createGain();f.buffer=buf;f.loop=!!bucle;
-    v.gain.value=vol;f.connect(v);conectar(v);f.start(cuando);if(hasta)f.stop(hasta);fuentes.push(f);return v;
-  };
-  listos.forEach(x=>x.voz&&sonar(x.voz,t0+x.ini+.3,0,1));
-  /* cada canción suena desde su viñeta hasta el siguiente cambio; baja cuando alguien habla */
-  const cambios=listos.map(x=>({x,m:x.p.musica})).filter((c,i)=>i===0||c.m);
-  cambios.forEach((c,n)=>{
-    const id=c.m||(P.musicas[0]||{}).nombre,i=P.musicas.findIndex(m=>m.nombre===id);
-    if(i<0||!pistas[i])return;
-    const fin=n+1<cambios.length?cambios[n+1].x.ini:total;
-    const v=sonar(pistas[i],t0+c.x.ini,t0+fin,.45,true);
-    listos.filter(x=>x.voz&&x.ini>=c.x.ini&&x.ini<fin).forEach(x=>{
-      v.gain.setTargetAtTime(.14,t0+x.ini+.1,.15);
-      v.gain.setTargetAtTime(.45,t0+x.ini+.3+x.voz.duration,.4);
-    });
-  });
-  return new Promise(res=>{
-    const cuadro=()=>{
-      if(mia!==sesion)return res(false);
-      const s=Math.max(0,ctx.currentTime-t0);
-      if(s>=total){estado('Fin');return res(true)}
-      let i=listos.findIndex(x=>s<x.ini+x.dur);if(i<0)i=listos.length-1;
-      const x=listos[i];dibujar(x.p,x.img,(s-x.ini)/x.dur,i);
-      estado(`Viñeta ${i+1}/${listos.length} · ${Math.floor(s)} de ${Math.round(total)} s`);
-      anim=requestAnimationFrame(cuadro);
-    };
-    cuadro();
-  });
-}
-
-$('ver').onclick=()=>reproducir();
-$('parar').onclick=()=>{parar();estado('')};
-
-if(fijo){
-  document.body.classList.add('solo');$('h1').textContent=P.titulo||'Héroes de Toumblin';
-  tamano();imagen(P.planos[0]?.img).then(i=>dibujar(P.planos[0],i,0,0));
-}
-</script>
-
-<script id="estudio">
-if(!fijo){
-const bd=new Promise((ok,no)=>{const r=indexedDB.open('toumblin',1);r.onupgradeneeded=()=>r.result.createObjectStore('p');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
-let espera;
-const guardarAuto=()=>{clearTimeout(espera);espera=setTimeout(async()=>{
-  try{(await bd).transaction('p','readwrite').objectStore('p').put(P,'actual')}catch{estado('No se pudo guardar solo: usa «Guardar copia»')}
-},400)};
-const leer=f=>new Promise(r=>{const x=new FileReader();x.onload=()=>r(x.result);x.readAsDataURL(f)});
-function bajar(blob,nombre){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=nombre;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)}
-const nombreArchivo=()=>(P.titulo||'capitulo').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^\w]+/g,'-').replace(/^-|-$/g,'').toLowerCase()||'capitulo';
-const el=(tag,props={},...hijos)=>{const e=Object.assign(document.createElement(tag),props);e.append(...hijos);return e};
-const nuevoPlano=(quien='NARRADOR',texto='',desc='')=>({quien,texto,desc,img:'',voz:'',seg:'',camara:'auto',musica:''});
-const archivo=(rotulo,tipo,alElegir)=>{const i=el('input',{type:'file',accept:tipo,onchange:async()=>{if(i.files[0]){await alElegir(await leer(i.files[0]));pintar()}}});return el('label',{className:'btn'},rotulo,i)};
-const lista=(valor,ops,cambio)=>{const s=el('select',{onchange:()=>{cambio(s.value);guardarAuto()}},...ops.map(([v,t])=>el('option',{value:v},t)));s.value=valor;return s};
-
-function pintar(){
-  $('titulo').value=P.titulo;$('formato').value=P.formato;
-  $('canciones').replaceChildren(...P.musicas.map((m,i)=>el('div',{className:'fila'},'♪ '+m.nombre,el('button',{onclick:()=>{P.musicas.splice(i,1);pintar()}},'Quitar'))));
-  $('planos').replaceChildren(...P.planos.map((p,i)=>{
-    const campo=(tag,k,props)=>{const c=el(tag,{...props,value:p[k]});c.oninput=()=>{p[k]=c.value;guardarAuto()};return c};
-    const mover=d=>{const j=i+d;if(j<0||j>=P.planos.length)return;[P.planos[i],P.planos[j]]=[P.planos[j],p];pintar()};
-    return el('div',{className:'plano'},
-      el('div',{className:'fila'},el('b',{},String(i+1)),campo('input','quien',{size:14}),
-        ...(p.img?[el('img',{src:p.img})]:[]),el('span',{className:'ok'},p.voz?'✓ voz':'')),
-      el('div',{className:'fila'},campo('textarea','texto',{rows:2,spellcheck:true,lang:'es'})),
-      el('div',{className:'fila'},campo('input','desc',{className:'ancho',placeholder:'Qué se ve en la viñeta'})),
-      el('div',{className:'fila'},
-        archivo('Imagen','image/*',d=>p.img=d),archivo('Voz','audio/*',d=>p.voz=d),
-        lista(p.camara,[['auto','Cámara auto'],['acercar','Acercar'],['alejar','Alejar'],['izquierda','Izquierda'],['derecha','Derecha'],['fija','Fija']],v=>p.camara=v),
-        lista(p.musica,[['','Música: sigue'],...P.musicas.map(m=>[m.nombre,m.nombre]),['-','Silencio']],v=>p.musica=v),
-        campo('input','seg',{type:'number',min:0,placeholder:'seg.',style:'width:80px'})),
-      el('div',{className:'fila'},el('button',{onclick:()=>mover(-1)},'↑'),el('button',{onclick:()=>mover(1)},'↓'),
-        el('button',{onclick:()=>{if(confirm('¿Borrar la viñeta '+(i+1)+'?')){P.planos.splice(i,1);pintar()}}},'Borrar')));
-  }));
-  guardarAuto();
-}
-
-/* Cada capítulo guarda su propio trabajo en el navegador; al cambiar no se pierde nada. */
-const pedir=(modo,f)=>bd.then(db=>new Promise((ok,no)=>{const t=db.transaction('p',modo),r=f(t.objectStore('p'));t.oncomplete=()=>ok(r.result);t.onerror=()=>no(t.error)}));
-for(let n=1;n<=10;n++){const id=String(n).padStart(2,'0');$('capitulo').append(el('option',{value:id},'Capítulo '+n))}
-$('capitulo').onchange=async e=>{
-  const id=e.target.value;e.target.value='';if(!id)return;
-  parar();clearTimeout(espera);
-  try{
-    if(P.planos.length)await pedir('readwrite',a=>a.put(P,P.cap||'suelto'));
-    let d=await pedir('readonly',a=>a.get(id));
-    if(!d){const r=await fetch(`capitulos/cap-${id}.json`);if(!r.ok)throw 0;d=await r.json();d.musicas=P.musicas;d.formato=P.formato}
-    d.cap=id;P=d;pintar();tamano();estado('Capítulo '+ +id+' abierto');
-  }catch{estado('No se pudo abrir. Entra por la dirección web del estudio o usa «Abrir copia»')}
-};
-
-$('titulo').oninput=e=>{P.titulo=e.target.value;guardarAuto()};
-$('formato').onchange=e=>{P.formato=e.target.value;parar();tamano();guardarAuto()};
-$('mas').onclick=()=>{P.planos.push(nuevoPlano());pintar()};
-$('nuevo').onclick=()=>{if(confirm('¿Empezar un capítulo nuevo? Guarda antes una copia del actual.')){parar();P={titulo:'',formato:P.formato,musicas:P.musicas,planos:[]};pintar()}};
-
-$('crear').onclick=()=>{
-  if(P.planos.length&&!confirm('Esto reemplaza las viñetas actuales. ¿Seguir?'))return;
-  const out=[];let desc='';
-  for(let l of $('guion').value.split('\n')){
-    l=l.trim();if(!l)continue;
-    const d=l.match(/^\[(.*)\]$/);if(d){desc=d[1];continue}
-    const m=l.match(/^([A-ZÁÉÍÓÚÜÑ][A-ZÁÉÍÓÚÜÑ0-9 ._'-]{0,29}):\s*(.*)$/);
-    out.push(m?nuevoPlano(m[1].trim(),m[2],desc):nuevoPlano('NARRADOR',l,desc));desc='';
-  }
-  if(out.length){P.planos=out;pintar();estado(out.length+' viñetas creadas')}
-};
-
-const enBloque=(id,campo)=>$(id).onchange=async e=>{
-  let n=0;const fuera=[];
-  for(const f of e.target.files){
-    const num=+(f.name.match(/(\d+)(?=\D*\.\w+$)/)||[])[1];
-    if(P.planos[num-1]){P.planos[num-1][campo]=await leer(f);n++}else fuera.push(f.name);
-  }
-  e.target.value='';pintar();
-  estado(`${n} colocados`+(fuera.length?` · sin viñeta: ${fuera.join(', ')}`:''));
-};
-enBloque('imagenes','img');enBloque('voces','voz');
-$('musica').onchange=async e=>{
-  for(const f of e.target.files){const nombre=f.name.replace(/\.\w+$/,'');P.musicas=P.musicas.filter(m=>m.nombre!==nombre);P.musicas.push({nombre,src:await leer(f)})}
-  e.target.value='';pintar();
-};
-
-$('guardar').onclick=()=>bajar(new Blob([JSON.stringify(P)],{type:'application/json'}),nombreArchivo()+'.json');
-$('abrir').onchange=async e=>{
-  try{const d=JSON.parse(await e.target.files[0].text());if(!Array.isArray(d.planos))throw 0;parar();P=d;pintar()}
-  catch{estado('Ese archivo no es una copia del estudio')}
-  e.target.value='';
-};
-
-$('html').onclick=()=>{
-  const c=document.documentElement.cloneNode(true);
-  c.querySelector('#estudio').remove();
-  for(const s of ['#planos','#canciones','#estado small','#capitulo'])c.querySelector(s).textContent='';
-  c.querySelector('#datos').textContent=JSON.stringify(P).replace(/</g,'\\u003c');
-  c.querySelector('title').textContent=P.titulo||'Héroes de Toumblin';
-  bajar(new Blob(['<!DOCTYPE html>\n'+c.outerHTML],{type:'text/html'}),nombreArchivo()+'.html');
-};
-
-$('video').onclick=async()=>{
-  const tipo=['video/mp4;codecs=avc1,mp4a','video/mp4','video/webm;codecs=vp9,opus','video/webm'].find(t=>window.MediaRecorder&&MediaRecorder.isTypeSupported(t));
-  if(!tipo){estado('Este navegador no puede crear video');return}
-  const salida=audioCtx().createMediaStreamDestination();tamano();
-  const flujo=new MediaStream([...cv.captureStream(30).getVideoTracks(),...salida.stream.getAudioTracks()]);
-  const rec=new MediaRecorder(flujo,{mimeType:tipo,videoBitsPerSecond:5e6}),partes=[];
-  rec.ondataavailable=e=>e.data.size&&partes.push(e.data);
-  const fin=new Promise(r=>rec.onstop=r);
-  rec.start(1000);
-  const completo=await reproducir(salida);
-  rec.stop();await fin;
-  if(completo){bajar(new Blob(partes,{type:tipo.split(';')[0]}),nombreArchivo()+(tipo.includes('mp4')?'.mp4':'.webm'));estado('Video descargado')}
-};
-
-bd.then(db=>{const r=db.transaction('p').objectStore('p').get('actual');r.onsuccess=()=>{if(r.result)P=r.result;pintar();tamano()}}).catch(pintar);
-}
-</script>
-</body>
-</html>
+<script src="estudio/personas.js"></script><script src="estudio/lugares.js"></script><script src="estudio/elenco.js"></script><script src="estudio/guion.js"></script><script src="estudio/mp4-muxer.js"></script><script src="estudio/motor.js"></script><script src="estudio/app.js"></script>
+</body></html>

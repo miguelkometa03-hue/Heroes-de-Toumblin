@@ -1,0 +1,75 @@
+/* ELENCO de Toumblin: un solo dibujo por personaje para toda la serie. */
+(function(){
+const D=window.DIB,{P,L,G,gr,osc,halo}=D;
+const gema=(x,y,r=17,c='#7ae8c8')=>`<circle cx="${x}" cy="${y}" r="${r*3}" fill="${halo(c)}"/><circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/><circle cx="${x-r*.3}" cy="${y-r*.3}" r="${r*.3}" fill="#fff"/>`;
+const rect=(x,y,w,h,f,e='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${e}/>`;
+const cuadros=c=>h=>[-.6,-.3,0,.3,.6].map(k=>rect(k*h-5,-740,10,310,c,'opacity=".45"')).join('')+[-690,-620,-550,-480].map(y=>rect(-h*.72,y,h*1.44,10,c,'opacity=".45"')).join('');
+const chaleco=(c,franja)=>h=>P(`M${-h*.7} -750 L-30 -752 L-12 -600 L-14 -440 L${-h*.74} -444Z M${h*.7} -750 L30 -752 L12 -600 L14 -440 L${h*.74} -444Z`,gr(c))+(franja?rect(-h*.7,-560,h*.6,22,franja)+rect(h*.1,-560,h*.6,22,franja):[-1,1].map(k=>rect(k*h*.44-26,-570,52,60,osc(c,.3),'rx="6"')).join(''));
+const correa=h=>L(`M${-h*.62} -756 L${h*.6} -450`,'#2a1c14',24);
+const vara=()=>L('M150 -1010 L-170 -250','#7a828a',34)+L('M150 -1010 L-170 -250','#dfe8f0',6)+L('M20 -700 L-44 -548','#22262c',46);
+const morral=h=>rect(-h*1.22,-720,h*.7,250,gr('#4a4a3a'),'rx="44"')+rect(h*.52,-720,h*.7,250,gr('#4a4a3a'),'rx="44"');
+const tiras=h=>L(`M${-h*.5} -756 L${-h*.56} -540 M${h*.5} -756 L${h*.56} -540`,'#3a3a2a',26);
+const delantal=c=>h=>P(`M${-h*.46} -660 L${h*.46} -660 L${h*.66} -300 L${-h*.66} -300Z`,gr(c))+L(`M${-h*.42} -660 L-46 -766 M${h*.42} -660 L46 -766`,c,14);
+const bolsillo=h=>rect(h*.16,-650,64,70,'#000','opacity=".14" rx="4"');
+const mascara=()=>P('M-92 -10 Q0 22 92 -10 L80 96 Q0 136 -80 96Z','#14161a')+P('M-96 -40 Q-100 -152 0 -156 Q100 -152 96 -40 Q50 -70 0 -70 Q-50 -70 -96 -40Z','#14161a');
+const sombrero=()=>P('M-150 -72 Q0 -130 150 -72 Q0 -46 -150 -72Z','#7a5a30')+P('M-78 -90 Q-72 -188 0 -190 Q72 -188 78 -90 Q0 -118 -78 -90Z','#8a6a3a')+L('M-78 -96 Q0 -124 78 -96','#2a1c10',12);
+const cicatrizCara=()=>L('M-62 -66 L-48 -20 L-40 40 L-34 104','#e0a890',7)+L('M-70 -44 l30 6 M-62 30 l28 2','#b07060',4);
+const lentes=()=>`<g fill="#cfe3f0" fill-opacity=".14" stroke="#3a3430" stroke-width="5"><circle cx="-36" cy="-5" r="27"/><circle cx="36" cy="-5" r="27"/></g>`+L('M-9 -7 Q0 -13 9 -7','#3a3430',5);
+const bigote=c=>()=>P('M-42 58 Q-18 36 0 46 Q18 36 42 58 Q18 60 0 56 Q-18 60 -42 58Z',c);
+const junta=(...f)=>(h,d)=>f.map(x=>x(h,d)).join('');
+const F={
+ julian:{n:'Julián «Super Kid»',piel:'#b87a4a',pelo:'#17110d',corte:'revuelto',edad:'joven',ancho:80,ment:108,ropa:'#2f4a6a',traje:'capucha',pantalon:'#4a4234',botas:'#4a3222',hombros:128,espalda:vara,encima:correa,d:'18 años. Estudia Derecho y lleva a la espalda una vara de metal gris.'},
+ beto:{n:'Beto Ríos',piel:'#a86a42',pelo:'#1a120c',corte:'corto',barba:'corta',ancho:86,ropa:'#7a6a48',pantalon:'#3a3a30',botas:'#2a2018',hombros:142,encima:bolsillo,d:'Once años cortando plátano en la finca La Esperanza.'},
+ anselmo:{n:'Viejo Anselmo',piel:'#9a6444',pelo:'#c8c8c4',corte:'calvo',barba:'corta',barbaC:'#d0d0cc',ancho:80,ropa:'#c8c0a8',pantalon:'#4a4438',hombros:128,d:'Treinta años en la finca sin levantar la voz.'},
+ limpia:{n:'El de la camisa limpia',piel:'#d8a882',pelo:'#2a221c',corte:'liso',ancho:80,ojos:'#2a3a4a',ropa:'#eef0f2',traje:'',pantalon:'#2a3038',botas:'#0c0c0e',hombros:130,encima:h=>L('M0 -760 V-440','#b8c0c8',6)+[0,1,2,3].map(i=>`<circle cx="12" cy="${-690+i*64}" r="7" fill="#8a949e"/>`).join(''),d:'Camisa limpia, botas limpias y una caja metálica.'},
+ armado:{n:'Hombre armado',piel:'#a87050',pelo:'#14100c',corte:'rapado',barba:'corta',ropa:'#3a4432',pantalon:'#2c3228',botas:'#141414',hombros:146,encima:junta(chaleco('#2a3024'),h=>L(`M${-h*.9} -520 L${h*.8} -660`,'#14161a',34)+L(`M${-h*.2} -570 l20 90`,'#14161a',24)),d:'Llegó en el camión sin placa.'},
+ nina:{n:'Yuliana',piel:'#b07448',pelo:'#17100c',corte:'trenzas',edad:'nino',fem:1,ropa:'#c8603a',falda:'#3a5a7a',acento:'#e0b040',d:'Siete años. Hija de la cocinera de la finca.'},
+ tray:{n:'Tray',piel:'#d8ac88',pelo:'#2a1a14',corte:'recogido',edad:'joven',fem:1,ancho:76,ment:104,ojos:'#4a6a6a',ropa:'#2a3a5a',falda:'#22304a',hombros:108,encima:h=>P('M-44 -778 L0 -706 L44 -778 Q0 -748 -44 -778Z','#eef0ee')+L('M0 -706 L0 -640','#8a2a2a',16),d:'15 años. Interna. Anota en un cuaderno lo que no entiende.'},
+ marcela:{n:'Marcela',piel:'#c8946c',pelo:'#17100c',corte:'largo',edad:'joven',fem:1,ropa:'#2a3a5a',falda:'#22304a',hombros:108,d:'La compañera de la cama de al lado.'},
+ andres:{n:'Andrés',piel:'#b98054',pelo:'#1c130d',corte:'revuelto',edad:'joven',ancho:80,ropa:'#8a3a32',traje:'abrigo',pantalon:'#2a3a52',hombros:122,d:'18 años. Panadero. Tiene una moto.'},
+ casera:{n:'La casera',piel:'#b88060',pelo:'#6a605a',corte:'recogido',fem:1,ancho:86,ropa:'#8a5a7a',falda:'#4a3a4a',hombros:126,encima:delantal('#d8d0b8'),d:'Dueña de la casa del pueblo.'},
+ tio:{n:'El tío de Andrés',piel:'#a87450',pelo:'#8a847c',corte:'calvo',barba:'bigote',barbaC:'#6a645c',ancho:92,ropa:'#d8d4c8',pantalon:'#3a3a3a',hombros:150,encima:delantal('#f4f0e4'),d:'Panadero de 52 años, con las manos blancas de harina.'},
+ canjur:{n:'Canjur «Can»',piel:'#8a5638',pelo:'#17110d',corte:'rapado',barba:'corta',ancho:90,ment:116,ropa:'#4a5a62',traje:'abrigo',pantalon:'#3a3a34',botas:'#5a4020',hombros:158,d:'40 años. Maestro de obra y de taller. Todos lo quieren.'},
+ tecnico:{n:'El técnico',piel:'#c09068',pelo:'#2a1c12',corte:'corto',ropa:'#d87a2a',traje:'overol',pantalon:'#3a4a5a',hombros:128,d:'Ayudante de la obra.'},
+ dimitri:{n:'Dimitri',piel:'#e0bc9c',pelo:'#5a4230',corte:'revuelto',palido:1,edad:'joven',ancho:78,ment:108,ojos:'#5a7a8a',ropa:'#a8c0b8',pantalon:'#8aa8a0',botas:'#c8b8a8',hombros:116,d:'23 años. Paciente de Los Álamos. Sabe cosas que nadie le enseñó.'},
+ rocio:{n:'Enfermera Rocío',piel:'#c89470',pelo:'#2a1a12',corte:'recogido',fem:1,ropa:'#eef4f4',traje:'bata',ropa2:'#8ac0c0',pantalon:'#dfe8e8',botas:'#eee',hombros:118,d:'Sale de la estación a las siete y diez.'},
+ doctora:{n:'La doctora',piel:'#d0a07c',pelo:'#4a2a1a',corte:'liso',fem:1,cara:lentes,ropa:'#eef0f4',ropa2:'#7a4a6a',traje:'bata',pantalon:'#3a3a48',hombros:116,d:'Psiquiatra del hospital.'},
+ paciente:{n:'Paciente',piel:'#b07c5c',pelo:'#b8b4ac',corte:'corto',barba:'corta',barbaC:'#c0bcb4',ropa:'#a8c0b8',pantalon:'#8aa8a0',hombros:120,d:'Lleva allí desde antes de que Dimitri naciera.'},
+ fabian:{n:'Fabián',piel:'#c89c7c',pelo:'#3a2c22',corte:'liso',palido:1,ropa:'#b8c4cc',pantalon:'#8a98a8',hombros:118,d:'Repite siempre la misma frase.'},
+ tendero:{n:'El tendero',piel:'#c08860',pelo:'#2a1c14',corte:'calvo',barba:'bigote',ancho:100,ment:120,ropa:'#d8b040',pantalon:'#3a3a34',hombros:170,d:'Ve televisión en su tienda de esquina.'},
+ cicatriz:{n:'El de la cicatriz',piel:'#b27a5a',pelo:'#14100e',corte:'corto',ancho:86,ment:120,ojos:'#1a1210',ropa:'#6a2a2a',pantalon:'#22242a',botas:'#101010',hombros:162,encima:cuadros('#1a1010'),cara:cicatrizCara,d:'Alto. Una cicatriz de la ceja a la mandíbula. Tiene una gema en la mano.'},
+ muneca:{n:'El joven de la muñeca',piel:'#c89470',pelo:'#3a2416',corte:'revuelto',edad:'joven',ropa:'#2a6a5a',traje:'capucha',pantalon:'#2a2e3a',hombros:122,encima:h=>gema(h*.93+10,-444,14),d:'Muestra la gema de su muñeca sin disimulo.'},
+ silbador:{n:'El de las manos en los bolsillos',piel:'#a86c48',pelo:'#0e0a08',corte:'rapado',ropa:'#3a3a44',traje:'abrigo',pantalon:'#1c1e24',hombros:134,d:'Silba. No se le ve ninguna gema.'},
+ vecina:{n:'La vecina',piel:'#c89c7c',pelo:'#5a5048',corte:'largo',fem:1,ropa:'#7a5a8a',hombros:112,d:'Mira desde la ventana del segundo piso.'},
+ elvira:{n:'Doña Elvira',piel:'#d0a488',pelo:'#dcdad6',corte:'recogido',fem:1,ancho:80,ropa:'#8a6a8a',traje:'poncho',ropa2:'#a888a0',falda:'#4a3a4a',cara:lentes,hombros:112,d:'84 años. Manos como raíces.'},
+ alma:{n:'Alma',piel:'#b87c54',pelo:'#1a100c',corte:'largo',fem:1,ancho:78,ment:106,ropa:'#3a7a78',pantalon:'#2a3450',hombros:114,d:'Cuida ancianos. Cuando toca a alguien siente un calor en la palma.'},
+ hija:{n:'La hija de doña Elvira',piel:'#d8ac8c',pelo:'#6a3a22',corte:'liso',fem:1,ropa:'#c8c0b8',traje:'abrigo',pantalon:'#3a3a44',hombros:118,d:'Contrata y despide desde la cocina.'},
+ senora:{n:'La señora de la tienda',piel:'#b47c58',pelo:'#8a8078',corte:'recogido',fem:1,ancho:90,ropa:'#b85a48',falda:'#3a3a4a',hombros:130,d:'Le duele la rodilla.'},
+ nestor:{n:'Néstor',piel:'#c89470',pelo:'#2a1c14',corte:'liso',ancho:84,ropa:'#3a6a98',pantalon:'#7a7258',hombros:136,encima:junta(cuadros('#e8eef4'),h=>gema(h*.93+10,-444,12)),d:'Camisa de cuadros, pantalón de dril y un maletín que no abre.'},
+ fabio:{n:'Fabio',piel:'#a87450',pelo:'#2a2018',corte:'corto',barba:'corta',ancho:90,ropa:'#4a6a4a',pantalon:'#2a2a30',hombros:146,encima:h=>rect(h*.2,-660,70,30,'#eee'),d:'Unos 40 años. Le falta un diente.'},
+ doctor:{n:'El doctor',piel:'#d4a684',pelo:'#8a8684',corte:'liso',canas:1,ancho:82,ojos:'#3a4a5a',ropa:'#7a7e84',traje:'',pantalon:'#24262c',hombros:132,cara:lentes,encima:h=>P('M-46 -778 L0 -716 L46 -778 Q0 -750 -46 -778Z','#e8e8e4'),d:'Unos 50 años. Siempre el suéter gris.'},
+ marta:{n:'Marta',piel:'#c8986f',pelo:'#2a1a14',corte:'recogido',fem:1,ropa:'#4a3a58',traje:'abrigo',pantalon:'#2a2a34',hombros:116,d:'45 años. Trabaja con el doctor desde hace nueve.'},
+ sombrero:{n:'El hombre del sombrero',piel:'#a06a46',pelo:'#8a8078',corte:'corto',ancho:74,ment:118,ropa:'#7a5a34',pantalon:'#3a3428',hombros:120,encima:junta(cuadros('#2a1c10'),h=>`<circle cx="${-h*.93-14}" cy="-444" r="17" fill="#e8c040"/>`),cara:junta(cicatrizCara,sombrero),d:'Unos 50 años, flaco, con una cicatriz vieja y reloj de oro.'},
+ chaleco:{n:'El muchacho del chaleco',piel:'#b47c54',pelo:'#14100c',corte:'rapado',edad:'joven',ropa:'#5a5a4a',pantalon:'#3a3a30',hombros:126,encima:chaleco('#22261e'),d:'Veintitantos, chaleco táctico.'},
+ cristian:{n:'Cristian',piel:'#c08a62',pelo:'#2a1a10',corte:'revuelto',edad:'joven',ancho:76,ment:100,palido:1,ropa:'#c8c4b0',traje:'capucha',pantalon:'#3a4a6a',hombros:104,d:'16 años. Lleva nueve días encerrado.'},
+ encap1:{n:'Encapuchado',piel:'#a87450',pelo:'#111',corte:'rapado',ropa:'#4a5236',pantalon:'#3a4028',botas:'#111',hombros:146,cara:mascara,encima:chaleco('#2a3020'),d:'Camuflado y con la cara tapada.'},
+ encap2:{n:'El otro encapuchado',piel:'#c08a62',pelo:'#111',corte:'rapado',ropa:'#565a3c',pantalon:'#42462c',botas:'#111',hombros:132,cara:mascara,encima:correa,d:'El segundo del camino.'},
+ rosalba:{n:'Rosalba',piel:'#a86c48',pelo:'#1a100c',corte:'recogido',fem:1,ancho:88,ropa:'#d87a58',falda:'#4a4a5a',hombros:128,encima:delantal('#7a9a6a'),d:'Tía de Yuliana. Trabaja en la galería.'},
+ personeria:{n:'La muchacha de la personería',piel:'#b88058',pelo:'#1a120c',corte:'coleta',fem:1,edad:'joven',ropa:'#e8e8e4',pantalon:'#2a3450',hombros:110,encima:chaleco('#2a5a9a'),d:'Unos 25 años, sola en un segundo piso.'},
+ enfermera:{n:'La enfermera',piel:'#9a6444',pelo:'#17100c',corte:'recogido',fem:1,ropa:'#7ac0c0',pantalon:'#5aa0a0',botas:'#eee',hombros:118,d:'La de turno en el puesto de salud.'},
+ hernan:{n:'Hernán',piel:'#c09070',pelo:'#c8c4bc',corte:'corto',barba:'bigote',barbaC:'#d0ccc4',ropa:'#d8c8a0',pantalon:'#5a4a3a',hombros:132,cara:lentes,d:'60 años. Tiene una emisora en su casa.'},
+ sofia:{n:'Sofía',piel:'#d0a07a',pelo:'#3a2016',corte:'largo',edad:'joven',fem:1,ropa:'#8a3a5a',pantalon:'#2a2a38',hombros:110,d:'Colectiva Mano Abierta.'},
+ chivo:{n:'Chivo (Mateo)',piel:'#b88258',pelo:'#2a180e',corte:'revuelto',edad:'joven',ancho:78,ropa:'#e0a830',pantalon:'#33333a',hombros:118,encima:h=>`<g transform="translate(${h*.34},-640)"><path d="M-30 30 Q-36 -10 -24 -30 L-8 -16 L8 -16 L24 -30 Q36 -10 30 30 Q0 46 -30 30Z" fill="#2a2a30"/><circle cx="-10" cy="4" r="4" fill="#e0c040"/><circle cx="10" cy="4" r="4" fill="#e0c040"/></g>`,d:'19 años. Camisa con un gato bordado.'},
+ oscar:{n:'El señor Óscar',piel:'#c09068',pelo:'#9a948c',corte:'calvo',ancho:90,ropa:'#cfd8e0',pantalon:'#3a3a40',hombros:142,d:'Unos 50 años. Decide qué sale publicado.'},
+ valentina:{n:'Valentina Ríos',piel:'#d4a47e',pelo:'#2a160e',corte:'coleta',fem:1,ropa:'#4a2a1e',traje:'abrigo',pantalon:'#2a3a52',hombros:118,espalda:morral,encima:tiras,d:'32 años. Periodista de La Línea.'},
+ panadero:{n:'El panadero',piel:'#b88460',pelo:'#2a1c14',corte:'corto',barba:'bigote',ropa:'#f0ece0',pantalon:'#3a3a3a',hombros:142,encima:delantal('#e8d8c0'),d:'Atiende la panadería.'},
+ gente:{n:'Gente',piel:'#b88460',pelo:'#2a1c14',corte:'corto',ropa:'#5a6a7a',pantalon:'#2a2e34',hombros:126},
+ gente2:{n:'Gente',piel:'#c89470',pelo:'#4a2a18',corte:'largo',fem:1,ropa:'#8a6a4a',falda:'#3a3a4a',hombros:112}
+};
+F.alma.espectro=1;F.muneca.gemaPos=1;
+D.fichas=F;
+/* nombre del que habla en el guion → ficha */
+D.NOMBRES={'CAMISA LIMPIA':'limpia','HOMBRE ARMADO':'armado','ANSELMO':'anselmo','SUPER KID':'julian','TRAY':'tray','ANDRÉS':'andres','CASERA':'casera','CANJUR':'canjur','DOCTORA':'doctora','PACIENTE':'paciente','TENDERO':'tendero','HOMBRE DE LA CICATRIZ':'cicatriz','JOVEN DE LA MUÑECA':'muneca','DOÑA ELVIRA':'elvira','ALMA':'alma','HIJA DE DOÑA ELVIRA':'hija','SEÑORA':'senora','NÉSTOR':'nestor','FABIO':'fabio','DOCTOR':'doctor','HOMBRE DEL SOMBRERO':'sombrero','MUCHACHO DEL CHALECO':'chaleco','ENCAPUCHADO 1':'encap1','ENCAPUCHADO 2':'encap2','CRISTIAN':'cristian','TÉCNICO':'tecnico','ROSALBA':'rosalba','BETO':'beto','MUCHACHA DE LA PERSONERÍA':'personeria','ENFERMERA':'enfermera','HERNÁN':'hernan','SOFÍA':'sofia','DIMITRI':'dimitri','CHIVO':'chivo','VALENTINA':'valentina','PANADERO':'panadero','VOZ':'doctor','MARTA':'marta'};
+D.dibujar=(id,e)=>D.persona(F[id]||F.gente,e||{});
+D.cab=id=>(F[id]||F.gente).edad==='nino'?-650:-888;
+})();

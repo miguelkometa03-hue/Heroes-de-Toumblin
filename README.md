@@ -1,18 +1,13 @@
-# Héroes de Toumblin
+# Los Héroes de Toumblin
 
-Historia de suspenso, acción, ciencia ficción, poderes y superhéroes.
+Abre la página, toca un capítulo y dale ▶. Se narra con la voz del teléfono y se puede descargar en MP4 (imagen, subtítulos y música).
 
-## Estudio (`index.html`)
+Dirección web (con GitHub Pages activado): https://miguelkometa03-hue.github.io/Heroes-de-Toumblin/
 
-Funciona desde el celular, sin instalar nada.
+- `capitulos/` — texto de los capítulos, en viñetas
+- `estudio/guion.js` — dirección: lugar, hora, personajes, planos, música y efectos
+- `estudio/elenco.js`, `estudio/lugares.js` — dibujos de personajes, escenarios y objetos
+- `estudio/motor.js` — planos, animación y exportación
+- `musica/` — pistas traídas de La Unión de los Destinos
 
-0. Elige un capítulo en **Abrir un capítulo** (del 1 al 10), o crea uno nuevo.
-1. Pega el guion (`NOMBRE: texto`, una línea por viñeta).
-2. Sube imágenes y voces nombradas con el número de la viñeta, y la música.
-3. Toca **Ver**, ajusta, y crea el **video** o el **HTML** del capítulo.
-
-El trabajo se guarda en el navegador. Usa **Guardar copia** al terminar cada sesión.
-
-Los HTML terminados van en `capitulos/`.
-
-Ojo: este repositorio es público. No subas aquí los secretos de la historia.
+Este repositorio es público: aquí no van la biblia ni los secretos de la historia.
