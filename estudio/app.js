@@ -121,7 +121,7 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden&&juega&&!ex
 let exportando=false,para=false;
 $('#bajar').onclick=async()=>{if(!L)return;if(exportando){para=true;return}pone_off();exportando=true;para=false;const b=$('#bajar'),pr=$('#prog'),r=$('#res');b.textContent='Cancelar';pr.hidden=false;pr.value=0;r.textContent='Preparando…';
   const[desde,hasta]=$('#parte').value.split(',').map(Number),sel=$('#parte').selectedIndex;
-  try{const s=await M.exportar(L,{desde,hasta,alto:+$('#cal').value,musica:$('#xMus').checked,sinSub:!$('#xSub').checked,volumen:opc.vol*1.3},(p,seg)=>{pr.value=p;r.textContent=`Creando video: ${Math.round(p*100)} %`+(p>.02?` · faltan ${hora(seg/p-seg)}`:'')},()=>para);
+  try{const s=await M.exportar(L,{desde,hasta,alto:+$('#cal').value,musica:$('#xMus').checked,sinSub:!$('#xSub').checked,volumen:L.some(f=>f.audio)?opc.vol*1.3:.6},(p,seg)=>{pr.value=p;r.textContent=`Creando video: ${Math.round(p*100)} %`+(p>.02?` · faltan ${hora(seg/p-seg)}`:'')},()=>para);
     const url=URL.createObjectURL(s.blob),nom=`toumblin-cap-${pad(n)}${sel?'-parte-'+sel:''}.mp4`;const a=document.createElement('a');a.href=url;a.download=nom;a.textContent=`Guardar ${nom} (${(s.blob.size/1e6).toFixed(0)} MB)`;a.className='b pri';r.textContent='';r.append(a);a.click()}
   catch(e){r.textContent=e.message==='cancelado'?'Descarga cancelada.':'No se pudo crear el video: '+e.message;console.error(e)}
   exportando=false;b.textContent='Descargar MP4';pr.hidden=true};
