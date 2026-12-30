@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Héroes de Toumblin · Estudio</title>
+<style>
+:root{--f:#0c0d14;--c:#171a26;--t:#eef0f7;--s:#9aa1b8;--a:#f2b134;--b:#2a2f42}
+*{box-sizing:border-box}
+body{margin:0;background:var(--f);color:var(--t);font:15px/1.45 system-ui,sans-serif}
+main{max-width:760px;margin:0 auto;padding:12px 12px 60px}
+h1{font-size:19px;color:var(--a);margin:6px 0 12px}
+canvas{width:100%;max-height:70vh;object-fit:contain;background:#000;border-radius:10px;display:block}
+section,.plano{background:var(--c);border:1px solid var(--b);border-radius:10px;padding:10px;margin-top:10px}
+button,.btn,select,input,textarea{font:inherit;color:var(--t);background:var(--b);border:0;border-radius:8px;padding:9px 11px}
+button,.btn{cursor:pointer;display:inline-block}
+.p{background:var(--a);color:#1a1200;font-weight:700}
+.fila{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
+textarea,.ancho{width:100%}
+input[type=file]{display:none}
+small{color:var(--s)}
+.plano img{width:88px;height:56px;object-fit:cover;border-radius:6px}
+.ok{color:#7ee08a}
+.solo .editor{display:none}
+</style>
+</head>
+<body>
+<main>
+<h1 id="h1">Héroes de Toumblin</h1>
+<canvas id="lienzo" width="1280" height="720"></canvas>
+<div class="fila">
+  <button class="p" id="ver">▶ Ver</button>
+  <button id="parar">■ Parar</button>
+  <span id="estado"><small></small></span>
+</div>
+
+<div class="editor">
+<section>
+  <input id="titulo" class="ancho" placeholder="Título del capítulo (ej. 01 · ...)">
+  <div class="fila">
+    <select id="formato"><option value="h">Horizontal (YouTube)</option><option value="v">Vertical (celular)</option></select>
+    <button id="video">⬇ Crear video</button>
+    <button id="html">⬇ Crear HTML</button>
+  </div>
+  <div class="fila">
+    <button id="guardar">Guardar copia</button>
+    <label class="btn">Abrir copia<input type="file" id="abrir" accept=".json"></label>
+    <button id="nuevo">Capítulo nuevo</button>
+  </div>
+</section>
+
+<section>
+  <b>1. Pega el guion</b><br>
+  <small>Una línea por viñeta: <code>NOMBRE: lo que dice</code>. Sin nombre = NARRADOR. Para describir la imagen escribe antes una línea entre [corchetes].</small>
+  <textarea id="guion" rows="6" placeholder="[descripción de la viñeta]&#10;NARRADOR: texto&#10;PERSONAJE: texto"></textarea>
+  <div class="fila"><button class="p" id="crear">Crear viñetas</button></div>
+</section>
+
+<section>
+  <b>2. Sube en bloque</b><br>
+  <small>Nombra cada archivo con el número de la viñeta (1.jpg, 2.mp3…) y se colocan solos.</small>
+  <div class="fila">
+    <label class="btn">Imágenes<input type="file" id="imagenes" accept="image/*" multiple></label>
+    <label class="btn">Voces<input type="file" id="voces" accept="audio/*" multiple></label>
+    <label class="btn">Música<input type="file" id="musica" accept="audio/*" multiple></label>
+  </div>
+  <div id="canciones"></div>
+</section>
+
+<div id="planos"></div>
+<div class="fila"><button id="mas">+ Viñeta</button></div>
+</div>
+</main>
+
+<script id="datos" type="application/json">null</script>
+<script id="motor">
+"use strict";
+const $=id=>document.getElementById(id);
+const fijo=JSON.parse($('datos').textContent);          // lleno solo en los HTML exportados
+let P=fijo||{titulo:'',formato:'h',musicas:[],planos:[]};
+const cv=$('lienzo'),g=cv.getContext('2d');
+let ac,fuentes=[],anim=0,sesion=0;
+const imgs=new Map(),auds=new Map();
+const estado=t=>$('estado').firstChild.textContent=t;
+const audioCtx=()=>ac||(ac=new AudioContext());
+
+function imagen(src){
+  if(!src)return Promise.resolve(null);
+  if(!imgs.has(src))imgs.set(src,new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=src}));
+  return imgs.get(src);
+}
+function audio(src){
+  if(!src)return Promise.resolve(null);
+  if(!auds.has(src))auds.set(src,fetch(src).then(r=>r.arrayBuffer()).then(b=>audioCtx().decodeAudioData(b)).catch(()=>null));
+  return auds.get(src);
+}
+
+/* Duración: manda la voz; sin voz, tiempo de lectura + 2 s. */
+function duracion(p,voz){
+  const base=voz?voz.duration+0.8:p.texto.split(/\s+/).filter(Boolean).length/2.5+2;
+  return Math.max(base,+p.seg||0,2);
+}
+
+function lineas(t,max){
+  const out=[];let l='';
+  for(const w of t.split(/\s+/)){
+    const n=l?l+' '+w:w;
+    if(l&&g.measureText(n).width>max){out.push(l);l=w}else l=n;
+  }
+  if(l)out.push(l);return out;
+}
+const color=n=>{let h=0;for(const c of n)h=(h*31+c.charCodeAt(0))%360;return`hsl(${h} 80% 68%)`};
+
+function dibujar(p,img,k,i){
+  const W=cv.width,H=cv.height;
+  g.fillStyle='#10121b';g.fillRect(0,0,W,H);
+  if(img){
+    let cam=p.camara||'auto';
+    if(cam==='auto')cam=['acercar','derecha','alejar','izquierda'][i%4];
+    let z=1.08,dx=0;
+    if(cam==='acercar')z=1+.14*k;
+    if(cam==='alejar')z=1.14-.14*k;
+    if(cam==='fija')z=1;
+    const e=Math.max(W/img.width,H/img.height)*z,w=img.width*e,h=img.height*e;
+    if(cam==='izquierda')dx=(w-W)/2*(1-2*k);
+    if(cam==='derecha')dx=(w-W)/2*(2*k-1);
+    g.drawImage(img,(W-w)/2+dx,(H-h)/2,w,h);
+  }else{
+    g.fillStyle='#8c93ad';g.font='30px system-ui';g.textAlign='center';
+    lineas(`Viñeta ${i+1}: ${p.desc||'sin imagen todavía'}`,W*.8).forEach((l,n)=>g.fillText(l,W/2,H*.3+n*40));
+  }
+  if(!p.texto)return;
+  const tam=W>H?34:36,alto=tam*1.3;
+  g.font=`${tam}px system-ui`;g.textAlign='center';
+  const todas=lineas(p.texto,W*.86),pags=Math.ceil(todas.length/3);
+  const pag=Math.min(pags-1,Math.floor(k*pags)),ls=todas.slice(pag*3,pag*3+3);
+  const y=H-ls.length*alto-(W>H?40:150);
+  g.fillStyle='rgba(6,7,12,.78)';g.fillRect(W*.04,y-alto,W*.92,(ls.length+1)*alto+14);
+  if(p.quien!=='NARRADOR'){g.fillStyle=color(p.quien);g.font=`bold ${tam*.8}px system-ui`;g.fillText(p.quien,W/2,y-6)}
+  g.fillStyle='#fff';g.font=`${p.quien==='NARRADOR'?'italic ':''}${tam}px system-ui`;
+  ls.forEach((l,n)=>g.fillText(l,W/2,y+(n+.9)*alto));
+}
+
+function tamano(){[cv.width,cv.height]=P.formato==='v'?[720,1280]:[1280,720]}
+
+function parar(){
+  sesion++;cancelAnimationFrame(anim);
+  fuentes.forEach(f=>{try{f.stop()}catch{}});fuentes=[];
+}
+
+async function reproducir(salida){
+  parar();const mia=sesion;
+  if(!P.planos.length){estado('Todavía no hay viñetas');return false}
+  const ctx=audioCtx();await ctx.resume();
+  estado('Preparando…');tamano();
+  const listos=await Promise.all(P.planos.map(async p=>({p,img:await imagen(p.img),voz:await audio(p.voz)})));
+  const pistas=await Promise.all(P.musicas.map(m=>audio(m.src)));
+  if(mia!==sesion)return false;
+  let t=0;for(const x of listos){x.ini=t;x.dur=duracion(x.p,x.voz);t+=x.dur}
+  const total=t,t0=ctx.currentTime+.15;
+  const conectar=n=>{n.connect(ctx.destination);if(salida)n.connect(salida)};
+  const sonar=(buf,cuando,hasta,vol,bucle)=>{
+    const f=ctx.createBufferSource(),v=ctx.createGain();f.buffer=buf;f.loop=!!bucle;
+    v.gain.value=vol;f.connect(v);conectar(v);f.start(cuando);if(hasta)f.stop(hasta);fuentes.push(f);return v;
+  };
+  listos.forEach(x=>x.voz&&sonar(x.voz,t0+x.ini+.3,0,1));
+  /* cada canción suena desde su viñeta hasta el siguiente cambio; baja cuando alguien habla */
+  const cambios=listos.map(x=>({x,m:x.p.musica})).filter((c,i)=>i===0||c.m);
+  cambios.forEach((c,n)=>{
+    const id=c.m||(P.musicas[0]||{}).nombre,i=P.musicas.findIndex(m=>m.nombre===id);
+    if(i<0||!pistas[i])return;
+    const fin=n+1<cambios.length?cambios[n+1].x.ini:total;
+    const v=sonar(pistas[i],t0+c.x.ini,t0+fin,.45,true);
+    listos.filter(x=>x.voz&&x.ini>=c.x.ini&&x.ini<fin).forEach(x=>{
+      v.gain.setTargetAtTime(.14,t0+x.ini+.1,.15);
+      v.gain.setTargetAtTime(.45,t0+x.ini+.3+x.voz.duration,.4);
+    });
+  });
+  return new Promise(res=>{
+    const cuadro=()=>{
+      if(mia!==sesion)return res(false);
+      const s=Math.max(0,ctx.currentTime-t0);
+      if(s>=total){estado('Fin');return res(true)}
+      let i=listos.findIndex(x=>s<x.ini+x.dur);if(i<0)i=listos.length-1;
+      const x=listos[i];dibujar(x.p,x.img,(s-x.ini)/x.dur,i);
+      estado(`Viñeta ${i+1}/${listos.length} · ${Math.floor(s)} de ${Math.round(total)} s`);
+      anim=requestAnimationFrame(cuadro);
+    };
+    cuadro();
+  });
+}
+
+$('ver').onclick=()=>reproducir();
+$('parar').onclick=()=>{parar();estado('')};
+
+if(fijo){
+  document.body.classList.add('solo');$('h1').textContent=P.titulo||'Héroes de Toumblin';
+  tamano();imagen(P.planos[0]?.img).then(i=>dibujar(P.planos[0],i,0,0));
+}
+</script>
+
+<script id="estudio">
+if(!fijo){
+const bd=new Promise((ok,no)=>{const r=indexedDB.open('toumblin',1);r.onupgradeneeded=()=>r.result.createObjectStore('p');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
+let espera;
+const guardarAuto=()=>{clearTimeout(espera);espera=setTimeout(async()=>{
+  try{(await bd).transaction('p','readwrite').objectStore('p').put(P,'actual')}catch{estado('No se pudo guardar solo: usa «Guardar copia»')}
+},400)};
+const leer=f=>new Promise(r=>{const x=new FileReader();x.onload=()=>r(x.result);x.readAsDataURL(f)});
+function bajar(blob,nombre){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=nombre;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)}
+const nombreArchivo=()=>(P.titulo||'capitulo').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^\w]+/g,'-').replace(/^-|-$/g,'').toLowerCase()||'capitulo';
+const el=(tag,props={},...hijos)=>{const e=Object.assign(document.createElement(tag),props);e.append(...hijos);return e};
+const nuevoPlano=(quien='NARRADOR',texto='',desc='')=>({quien,texto,desc,img:'',voz:'',seg:'',camara:'auto',musica:''});
+const archivo=(rotulo,tipo,alElegir)=>{const i=el('input',{type:'file',accept:tipo,onchange:async()=>{if(i.files[0]){await alElegir(await leer(i.files[0]));pintar()}}});return el('label',{className:'btn'},rotulo,i)};
+const lista=(valor,ops,cambio)=>{const s=el('select',{onchange:()=>{cambio(s.value);guardarAuto()}},...ops.map(([v,t])=>el('option',{value:v},t)));s.value=valor;return s};
+
+function pintar(){
+  $('titulo').value=P.titulo;$('formato').value=P.formato;
+  $('canciones').replaceChildren(...P.musicas.map((m,i)=>el('div',{className:'fila'},'♪ '+m.nombre,el('button',{onclick:()=>{P.musicas.splice(i,1);pintar()}},'Quitar'))));
+  $('planos').replaceChildren(...P.planos.map((p,i)=>{
+    const campo=(tag,k,props)=>{const c=el(tag,{...props,value:p[k]});c.oninput=()=>{p[k]=c.value;guardarAuto()};return c};
+    const mover=d=>{const j=i+d;if(j<0||j>=P.planos.length)return;[P.planos[i],P.planos[j]]=[P.planos[j],p];pintar()};
+    return el('div',{className:'plano'},
+      el('div',{className:'fila'},el('b',{},String(i+1)),campo('input','quien',{size:14}),
+        ...(p.img?[el('img',{src:p.img})]:[]),el('span',{className:'ok'},p.voz?'✓ voz':'')),
+      el('div',{className:'fila'},campo('textarea','texto',{rows:2,spellcheck:true,lang:'es'})),
+      el('div',{className:'fila'},campo('input','desc',{className:'ancho',placeholder:'Qué se ve en la viñeta'})),
+      el('div',{className:'fila'},
+        archivo('Imagen','image/*',d=>p.img=d),archivo('Voz','audio/*',d=>p.voz=d),
+        lista(p.camara,[['auto','Cámara auto'],['acercar','Acercar'],['alejar','Alejar'],['izquierda','Izquierda'],['derecha','Derecha'],['fija','Fija']],v=>p.camara=v),
+        lista(p.musica,[['','Música: sigue'],...P.musicas.map(m=>[m.nombre,m.nombre]),['-','Silencio']],v=>p.musica=v),
+        campo('input','seg',{type:'number',min:0,placeholder:'seg.',style:'width:80px'})),
+      el('div',{className:'fila'},el('button',{onclick:()=>mover(-1)},'↑'),el('button',{onclick:()=>mover(1)},'↓'),
+        el('button',{onclick:()=>{if(confirm('¿Borrar la viñeta '+(i+1)+'?')){P.planos.splice(i,1);pintar()}}},'Borrar')));
+  }));
+  guardarAuto();
+}
+
+$('titulo').oninput=e=>{P.titulo=e.target.value;guardarAuto()};
+$('formato').onchange=e=>{P.formato=e.target.value;parar();tamano();guardarAuto()};
+$('mas').onclick=()=>{P.planos.push(nuevoPlano());pintar()};
+$('nuevo').onclick=()=>{if(confirm('¿Empezar un capítulo nuevo? Guarda antes una copia del actual.')){parar();P={titulo:'',formato:P.formato,musicas:P.musicas,planos:[]};pintar()}};
+
+$('crear').onclick=()=>{
+  if(P.planos.length&&!confirm('Esto reemplaza las viñetas actuales. ¿Seguir?'))return;
+  const out=[];let desc='';
+  for(let l of $('guion').value.split('\n')){
+    l=l.trim();if(!l)continue;
+    const d=l.match(/^\[(.*)\]$/);if(d){desc=d[1];continue}
+    const m=l.match(/^([A-ZÁÉÍÓÚÜÑ][A-ZÁÉÍÓÚÜÑ0-9 ._'-]{0,29}):\s*(.*)$/);
+    out.push(m?nuevoPlano(m[1].trim(),m[2],desc):nuevoPlano('NARRADOR',l,desc));desc='';
+  }
+  if(out.length){P.planos=out;pintar();estado(out.length+' viñetas creadas')}
+};
+
+const enBloque=(id,campo)=>$(id).onchange=async e=>{
+  let n=0;const fuera=[];
+  for(const f of e.target.files){
+    const num=+(f.name.match(/(\d+)(?=\D*\.\w+$)/)||[])[1];
+    if(P.planos[num-1]){P.planos[num-1][campo]=await leer(f);n++}else fuera.push(f.name);
+  }
+  e.target.value='';pintar();
+  estado(`${n} colocados`+(fuera.length?` · sin viñeta: ${fuera.join(', ')}`:''));
+};
+enBloque('imagenes','img');enBloque('voces','voz');
+$('musica').onchange=async e=>{
+  for(const f of e.target.files){const nombre=f.name.replace(/\.\w+$/,'');P.musicas=P.musicas.filter(m=>m.nombre!==nombre);P.musicas.push({nombre,src:await leer(f)})}
+  e.target.value='';pintar();
+};
+
+$('guardar').onclick=()=>bajar(new Blob([JSON.stringify(P)],{type:'application/json'}),nombreArchivo()+'.json');
+$('abrir').onchange=async e=>{
+  try{const d=JSON.parse(await e.target.files[0].text());if(!Array.isArray(d.planos))throw 0;parar();P=d;pintar()}
+  catch{estado('Ese archivo no es una copia del estudio')}
+  e.target.value='';
+};
+
+$('html').onclick=()=>{
+  const c=document.documentElement.cloneNode(true);
+  c.querySelector('#estudio').remove();
+  for(const s of ['#planos','#canciones','#estado small'])c.querySelector(s).textContent='';
+  c.querySelector('#datos').textContent=JSON.stringify(P).replace(/</g,'\\u003c');
+  c.querySelector('title').textContent=P.titulo||'Héroes de Toumblin';
+  bajar(new Blob(['<!DOCTYPE html>\n'+c.outerHTML],{type:'text/html'}),nombreArchivo()+'.html');
+};
+
+$('video').onclick=async()=>{
+  const tipo=['video/mp4;codecs=avc1,mp4a','video/mp4','video/webm;codecs=vp9,opus','video/webm'].find(t=>window.MediaRecorder&&MediaRecorder.isTypeSupported(t));
+  if(!tipo){estado('Este navegador no puede crear video');return}
+  const salida=audioCtx().createMediaStreamDestination();tamano();
+  const flujo=new MediaStream([...cv.captureStream(30).getVideoTracks(),...salida.stream.getAudioTracks()]);
+  const rec=new MediaRecorder(flujo,{mimeType:tipo,videoBitsPerSecond:5e6}),partes=[];
+  rec.ondataavailable=e=>e.data.size&&partes.push(e.data);
+  const fin=new Promise(r=>rec.onstop=r);
+  rec.start(1000);
+  const completo=await reproducir(salida);
+  rec.stop();await fin;
+  if(completo){bajar(new Blob(partes,{type:tipo.split(';')[0]}),nombreArchivo()+(tipo.includes('mp4')?'.mp4':'.webm'));estado('Video descargado')}
+};
+
+bd.then(db=>{const r=db.transaction('p').objectStore('p').get('actual');r.onsuccess=()=>{if(r.result)P=r.result;pintar();tamano()}}).catch(pintar);
+}
+</script>
+</body>
+</html>
