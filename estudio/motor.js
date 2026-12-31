@@ -7,13 +7,16 @@ const suave=x=>x<0?0:x>1?1:x*x*(3-2*x);
 const limpio=t=>t.replace(/\*+/g,'').replace(/^\s*[—.]\s*/,'').replace(/\s+/g,' ').trim();M.limpio=limpio;
 
 /* ---------- dirección ---------- */
-const MENCION={julian:/Super Kid|muchacho de la vara|Juli[aá]n|El de la vara/,beto:/\bBeto\b/,anselmo:/Anselmo|el Viejo/i,limpia:/camisa limpia/i,armado:/fusil|encañon|hombres armados/i,nina:/la niña|Yuliana/i,
+const MENCION={kevin:/\bKevin\b|soldado más joven/,sargento:/[Ss]argento/,comandante:/[Cc]omandante/,teniente:/[Tt]eniente/,coronel:/[Cc]oronel/,asistente:/asistente/i,
+tronly:/\bTronly\b/,mujerinq:/La mujer (abrió|la miró|se quedó)|una mujer con un niño/,tendera:/señora de la tienda/,mujerchaleco:/mujer del chaleco|mujer con el pelo|La mujer caminó|La mujer le puso/,rapado:/rapado/i,gorra:/de la gorra|[Ee]l muchacho de la gorra|Y el tercero/,
+chucho:/Chucho/,abrigo:/abrigo gris|La mujer (no|sacó|dejó|se acercó|abrió|guardó)/,guante:/del guante/,ramiro:/Ramiro/,flash:/\bFlash\b/,laser:/rayo en los ojos/,vecino:/vecino/i,mesero:/mesero/i,oscarm:/[ÓO]scar/,buzo:/buzo gris|El muchacho frunció/,civil:/hombres de civil|El hombre deslizó/,cansado:/ojos cansados|hombre del vaso/,
+julian:/Super Kid|muchacho de la vara|Juli[aá]n|El de la vara/,beto:/\bBeto\b/,anselmo:/Anselmo|el Viejo/i,limpia:/camisa limpia/i,armado:/fusil|encañon|hombres armados/i,nina:/la niña|Yuliana/i,
 tray:/\bTray\b/,marcela:/Marcela/,andres:/Andr[eé]s|El muchacho se llamaba/,casera:/casera|La mujer/,tio:/\bt[ií]o\b/i,canjur:/Canjur|\bCan\b|Un hombre contest/,tecnico:/t[eé]cnico/i,
 dimitri:/Dimitri/,rocio:/Roc[ií]o/,doctora:/doctora/i,paciente:/Uno de ellos|le dijo el hombre/i,fabian:/Fabi[aá]n/,tendero:/hombre gordo|tendero/i,cicatriz:/cicatriz|El hombre|camisa de cuadros/,muneca:/de la muñeca|joven de la muñeca|El m[aá]s joven|Otro, m[aá]s joven/i,silbador:/bolsillos|silb|El tercero/i,vecina:/señora colgando|mujer en la ventana/i,
 elvira:/Elvira|la vieja/,alma:/\bAlma\b/,hija:/La hija/,senora:/La señora|dos señoras|una señora/i,nestor:/N[eé]stor/,fabio:/Fabio/,doctor:/[Ee]l doctor|El hombre levant|el hombre hizo/,marta:/Marta/,
 sombrero:/sombrero/,chaleco:/chaleco(?! azul)/,cristian:/Cristian/,encap1:/El primero|encapuchad|hombres? camuflad/,encap2:/el segundo/i,rosalba:/Rosalba/,personeria:/La muchacha|chaleco azul/,enfermera:/enfermera/i,hernan:/Hern[aá]n/,
 sofia:/Sof[ií]a/,chivo:/Chivo|Mateo|camisa de gato/,oscar:/[OÓ]scar|manga corta/,valentina:/Valentina|chaqueta de cuero/,panadero:/panader/i,gente:/un hombre se qued|Miraba a la gente/i};
-const OBJ=[['vara',/\bvara\b/i],['gemaMuneca',/gema.{0,30}muñeca|muñeca.{0,40}(gema|punto duro)/i],['gemaPecho',/esternón/i],['llamada',/marcó (el|un) número|altavoz/i],['celular',/\bcelular\b|\bteléfono\b/i],['llave',/\bllave\b/i],['cuaderno',/cuaderno|libreta|[Ee]scribió/],['papel',/\bpapel\b|\bhoja\b/i],['mapa',/\bmapa\b/i],['billete',/billete/i],['monedas',/\bplata\b|\bpesos\b|mil al mes/i],['pan',/\bpan\b/],['tinto',/\btinto\b/i],['tv',/televisi[oó]n|televisor|noticiero/i],['radio',/\bradio\b/],['brazogris',/antebrazo|piel gris/i],['maletin',/malet[ií]n/i],['gato',/\bgato\b(?! bordado)/],['caja',/caja metálica|abrió la caja/i]];
+const OBJ=[['vara',/\bvara\b/i],['gemaMuneca',/gema.{0,30}muñeca|muñeca.{0,40}(gema|punto duro)/i],['gemaPecho',/esternón/i],['llamada',/marcó (el|un) número|altavoz/i],['celular',/\bcelular\b|\bteléfono\b/i],['llave',/\bllave\b/i],['cuaderno',/cuaderno|libreta|[Ee]scribió/],['papel',/\bpapel\b|\bhoja\b/i],['mapa',/\bmapa\b/i],['billete',/billete/i],['monedas',/\bplata\b|\bpesos\b|mil al mes/i],['pan',/\bpan\b/],['tinto',/\btinto\b/i],['tv',/televisi[oó]n|televisor|noticiero/i],['radio',/\bradio\b/],['brazogris',/antebrazo|piel gris/i],['maletin',/malet[ií]n/i],['credencial',/credencial/i],['aparato',/\baparato\b/i],['tarjeta',/tarjeta blanca/i],['gato',/\bgato\b(?! bordado)/],['caja',/caja metálica|abrió la caja/i]];
 const ROTULO=/^(Dij[oe]|Pregunt[oó]|Respondi[oó]|Contest[oó]|Le dijo|Grit[oó]|Susurr[oó]|Repiti[oó]|Decía|Insisti[oó]|Explic[oó])/;
 const EMO=/llor|lágrim|miró|mir[aá]ndol|se qued[oó] (callad|quiet)|pensó|sintió|temblab|sonri[oó]|se rio|frunció|cara/i;
 
@@ -97,7 +100,7 @@ function colocar(f){const q=f.q.filter(id=>D.fichas[id]),n=q.length;if(!n)return
     else y=CAB[f.plano]-(n>1?-888:D.cab(id))*sc;
     if(f.detras&&id==='cicatriz'){x=1010;sc=s*1.06;y=CAB[f.plano]+888*sc-90}if(f.detras&&id==='dimitri')x=690;
     return{id,x,s:sc,y}})}
-async function persona(p,e,hora){D.reiniciar();const s=`<g transform="translate(${p.x},${p.y.toFixed(0)}) scale(${p.s})">${D.dibujar(p.id,e)}</g>`;return tenir(await raster(svg(s,1600,900),1280,720,0),hora)}
+async function persona(p,e,hora,viste){D.reiniciar();const s=`<g transform="translate(${p.x},${p.y.toFixed(0)}) scale(${p.s})">${D.dibujar(viste&&viste[p.id]||p.id,e)}</g>`;return tenir(await raster(svg(s,1600,900),1280,720,0),hora)}
 async function retrato(id){D.reiniciar();return imagen(svg(`<g transform="translate(200,1155) scale(1.12)">${D.dibujar(id,{})}</g>`,400,400,'0 0 400 400'))}M.retrato=retrato;
 
 M.preparar=async function(f){
@@ -105,7 +108,7 @@ M.preparar=async function(f){
   if(f.tipo!=='plano'){o.bg=await fondo(f.esc.lugar,f.esc.hora,'m',0);return o}
   const e=f.esc;
   if(f.plano==='tel'){o.tel=[];let k=0;for(const id of f.q){const lugar=e.tel[id],bg=await fondo(lugar,e.hora,'tel',0);const p={id,x:k?1200:400,s:1.15,y:370-D.cab(id)*1.15};
-      const activo=f.habla===id;o.tel.push({id,bg,fr:[await persona(p,{boca:'cerrada',mira:k?-1:1},e.hora),activo?await persona(p,{boca:'media',mira:k?-1:1},e.hora):null,activo?await persona(p,{boca:'abierta',mira:k?-1:1},e.hora):null,await persona(p,{boca:'cerrada',ojos:'cerrados'},e.hora)]});k++}return o}
+      const activo=f.habla===id;o.tel.push({id,bg,fr:[await persona(p,{boca:'cerrada',mira:k?-1:1},e.hora,e.viste),activo?await persona(p,{boca:'media',mira:k?-1:1},e.hora,e.viste):null,activo?await persona(p,{boca:'abierta',mira:k?-1:1},e.hora,e.viste):null,await persona(p,{boca:'cerrada',ojos:'cerrados'},e.hora,e.viste)]});k++}return o}
   const pos=colocar(f),lado=f.plano==='det'?0:pos.length===1?(pos[0].x<800?-.6:pos[0].x>800?.6:((f.i%3)-1)*.7):0;
   o.bg=await fondo(e.lugar,e.hora,f.plano,lado);
   if(f.plano==='det'){D.reiniciar();const g=D.objetos[f.obj],s=g?g(f.x):'';o.obj=await raster(svg(`<g transform="translate(800,390) scale(1.12)">${s}</g>`,1600,900),1280,720,0);return o}
@@ -115,9 +118,9 @@ M.preparar=async function(f){
     const animo=f.fx==='rojo'||f.fx==='disparo'||f.fx==='grito'?'tenso':e.musica==='triste'?'triste':null;
     const base={mira,animo,brillo:f.fx==='gema'&&f.espectro===undefined&&p.id==='alma'};
     const abre=f.fx==='grito'&&p.id==='anselmo';
-    const c=await persona(p,{...base,boca:abre?'abierta':'cerrada'},e.hora);
+    const c=await persona(p,{...base,boca:abre?'abierta':'cerrada'},e.hora,e.viste);
     const habla1=p.id===habla&&!abre;
-    o.gente.push({id:p.id,p,c:[c,habla1?await persona(p,{...base,boca:'media'},e.hora):c,habla1?await persona(p,{...base,boca:'abierta'},e.hora):c,abre?c:await persona(p,{...base,boca:'cerrada',ojos:'cerrados'},e.hora)]});
+    o.gente.push({id:p.id,p,c:[c,habla1?await persona(p,{...base,boca:'media'},e.hora,e.viste):c,habla1?await persona(p,{...base,boca:'abierta'},e.hora,e.viste):c,abre?c:await persona(p,{...base,boca:'cerrada',ojos:'cerrados'},e.hora,e.viste)]});
   }
   if(f.plano==='ots'){const otro=D.fichas[f.q[1]];if(otro){const s=pos[0]&&pos[0].x>800?360:1240;D.reiniciar();
       const pelo=D.osc(otro.pelo,.45),ropa=D.osc(otro.ropa,.55),largo=otro.fem&&otro.corte!=='recogido';

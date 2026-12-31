@@ -117,6 +117,6 @@ D.persona=function(o,e={}){
   const sc=nino?1.12:.92; s+=G(`translate(0,${nino?-900:-888}) scale(${sc}) rotate(${e.inclina||0})`,cabeza(o,e));
   if(o.cara) s+=G(`translate(0,${nino?-900:-888}) scale(${sc}) rotate(${e.inclina||0})`,o.cara(D));
   if(e.pose==='sostiene'&&e.objeto) s+=G(`translate(${h*.93-106},-640) scale(.62)`,e.objeto);
-  return nino?G('scale(.72)',s):s;
+  return nino?G('scale(.72)',s):o.alto?G(`scale(${o.alto})`,s):s;
 };
 })();
