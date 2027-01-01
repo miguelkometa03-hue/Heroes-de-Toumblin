@@ -7,7 +7,8 @@ const suave=x=>x<0?0:x>1?1:x*x*(3-2*x);
 const limpio=t=>t.replace(/\*+/g,'').replace(/^\s*[—.]\s*/,'').replace(/\s+/g,' ').trim();M.limpio=limpio;
 
 /* ---------- dirección ---------- */
-const MENCION={kevin:/\bKevin\b|soldado más joven/,sargento:/[Ss]argento/,comandante:/[Cc]omandante/,teniente:/[Tt]eniente/,coronel:/[Cc]oronel/,asistente:/asistente/i,
+const MENCION={mujergema:/[Ll]a mujer (estaba|levantó|con el pecho)/,narizrota:/nariz rota|[Ee]l hombre de la nariz/,mujerceja:/cicatriz en la ceja|mujer de la cicatriz|La mujer (lo|gritó|dio)/,barrendero:/barrendero|chaleco reflectivo barría/,trajegris:/más alto|traje gris/,trajegris2:/El otro/,esquina:/El hombre|chaqueta negra/,ramiroc:/Ramiro|conductor/,vecinosp:/vecino/i,
+kevin:/\bKevin\b|soldado más joven/,sargento:/[Ss]argento/,comandante:/[Cc]omandante/,teniente:/[Tt]eniente/,coronel:/[Cc]oronel/,asistente:/asistente/i,
 tronly:/\bTronly\b/,mujerinq:/La mujer (abrió|la miró|se quedó)|una mujer con un niño/,tendera:/señora de la tienda/,mujerchaleco:/mujer del chaleco|mujer con el pelo|La mujer caminó|La mujer le puso/,rapado:/rapado/i,gorra:/de la gorra|[Ee]l muchacho de la gorra|Y el tercero/,
 chucho:/Chucho/,abrigo:/abrigo gris|La mujer (no|sacó|dejó|se acercó|abrió|guardó)/,guante:/del guante/,ramiro:/Ramiro/,flash:/\bFlash\b/,laser:/rayo en los ojos/,vecino:/vecino/i,mesero:/mesero/i,oscarm:/[ÓO]scar/,buzo:/buzo gris|El muchacho frunció/,civil:/hombres de civil|El hombre deslizó/,cansado:/ojos cansados|hombre del vaso/,
 julian:/Super Kid|muchacho de la vara|Juli[aá]n|El de la vara/,beto:/\bBeto\b/,anselmo:/Anselmo|el Viejo/i,limpia:/camisa limpia/i,armado:/fusil|encañon|hombres armados/i,nina:/la niña|Yuliana/i,
@@ -132,12 +133,13 @@ M.preparar=async function(f){
 const azar=(i,k)=>{const v=Math.sin(i*127.1+k*311.7)*43758.5453;return v-Math.floor(v)};
 function particulas(x,tipo,t,w,h){if(!tipo)return;const u=w/1280,N=tipo==='luces'?22:34;x.save();
   for(let i=0;i<N;i++){const A=azar(i,1),B=azar(i,2),v=.4+B;let px,py;
+    if(tipo==='lluvia'){for(let k=0;k<6;k++){const a=azar(i*6+k,5),b=azar(i*6+k,9),X=(a*1.2-.05)*w,Y=((b+t*1.6)%1.1-.05)*h;x.strokeStyle='rgba(210,228,240,.38)';x.lineWidth=1.6*u;x.beginPath();x.moveTo(X,Y);x.lineTo(X-9*u,Y+34*u);x.stroke()}continue}
     if(tipo==='niebla'){if(i>7)break;px=((A+t*.012*v)%1.4-.2)*w;py=h*(.55+B*.4);const g=x.createRadialGradient(px,py,0,px,py,w*.22);g.addColorStop(0,'rgba(220,230,235,.13)');g.addColorStop(1,'rgba(220,230,235,0)');x.fillStyle=g;x.fillRect(px-w*.22,py-w*.22,w*.44,w*.44);continue}
     if(tipo==='luces'){px=(A+Math.sin(t*.35+i*2)*.04)*w;py=(.4+B*.55+Math.cos(t*.3+i)*.03)*h;x.fillStyle=`rgba(230,255,170,${.35+.35*Math.sin(t*1.7+i*3)})`}
     else{px=((A+t*.006*v)%1)*w;py=(B+Math.sin(t*.3+i)*.02)*h;x.fillStyle=`rgba(255,240,215,${.08+.16*A})`}
     x.beginPath();x.arc(px,py,(1.2+A*2.2)*u,0,7);x.fill()}
   x.restore()}
-const AIRE=f=>{const l=f.esc.lugar,h=f.esc.hora;if(['patio','galpon'].includes(l)&&h!=='dia')return'niebla';if(h==='noche'&&['camino','patiogato','trasero'].includes(l))return'luces';return['nido'].includes(l)?'luces':'polvo'};
+const AIRE=f=>{const l=f.esc.lugar,h=f.esc.hora;if(['barranco','curva'].includes(l)||l==='retenvega')return'lluvia';if(['patio','galpon'].includes(l)&&h!=='dia')return'niebla';if(h==='noche'&&['camino','patiogato','trasero'].includes(l))return'luces';return['nido'].includes(l)?'luces':'polvo'};
 function vineta(x,w,h){const g=x.createRadialGradient(w/2,h*.46,h*.42,w/2,h*.5,w*.66);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,.55)');x.fillStyle=g;x.fillRect(0,0,w,h)}
 function capa(x,img,w,h,z,dx,dy){x.drawImage(img,(w-w*z)/2+dx*w,(h-h*z)/2+dy*h,w*z,h*z)}
 const boca=(t,dur,i)=>{if(t<.15||t>dur)return 0;const v=Math.sin(t*17+i)+Math.sin(t*9.3+i*2)*.8;return v>.7?2:v>-.4?1:0};
