@@ -91,6 +91,7 @@ function bucle(ts){requestAnimationFrame(bucle);const dt=Math.min(.1,(ts-antesTs
   const clave=`${i}|${t.toFixed(2)}|${opc.sub}`;if(clave===pintado)return;pintado=clave;
   const voz=!juega?0:opc.voz&&!dicho.fin?999:dicho.en?dicho.en:f.dur-.7;
   M.pintar(cx,o,listo.get(i-1),juega?t:Math.max(t,.9),lz.width,lz.height,{voz,pag:(f.dur-.7)/opc.vel,car:opc.voz&&!dicho.fin?dicho.car:dicho.en?1e9:null,sinSub:!opc.sub});
+  const r=[i,i-1,i-2].map(k=>L[k]&&L[k].ref).find(Boolean),a=$('#ref');a.hidden=!r;if(r&&a.dataset.n!=r){a.dataset.n=r;a.href='#cap-'+r;a.textContent=`↩ Ver episodio ${r}`}
   $('#tm').textContent=`${hora(f.t0+Math.min(t,f.dur))} / ${hora(L.total)}`}
 requestAnimationFrame(bucle);
 

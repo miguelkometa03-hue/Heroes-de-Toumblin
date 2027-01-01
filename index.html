@@ -14,7 +14,7 @@ h1{font:600 1.55rem/1.15 Georgia,serif;margin:0;text-wrap:balance}h2{margin:22px
 .esc img{width:96px;aspect-ratio:16/9;border-radius:6px;flex:none}.esc.on{border-color:var(--a)}.esc b{display:block;font-size:.95rem}
 .barra{display:flex;gap:8px;align-items:center;padding:8px}.barra select{flex:1;min-width:0}.campo{width:100%;padding:12px;border-radius:10px;border:1px solid var(--l);background:var(--p)}
 #cap{max-width:960px;margin:auto;padding-bottom:40px}#esc{position:sticky;top:0;z-index:5;background:#000}
-#marco{position:relative}#lz{display:block;width:100%;aspect-ratio:16/9;background:#000}
+#ref{display:block;text-align:center;margin:8px 0;text-decoration:none}#ref[hidden]{display:none}#marco{position:relative}#lz{display:block;width:100%;aspect-ratio:16/9;background:#000}
 #carga{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(4,6,10,.7);color:var(--t2);text-align:center;padding:20px}
 .tr{display:flex;gap:6px;align-items:center;padding:8px;background:var(--p)}.tr .b{padding:9px 12px}#pos{flex:1;min-width:0;accent-color:var(--a);height:28px}#tm{font-size:.74rem;color:var(--t2);font-variant-numeric:tabular-nums;white-space:nowrap}
 #esc:fullscreen{display:flex;flex-direction:column;justify-content:center}#esc:fullscreen #lz{max-height:calc(100vh - 62px);object-fit:contain}
@@ -37,6 +37,7 @@ progress{width:100%;height:14px;accent-color:var(--a);margin-top:12px}#res{margi
  <div class="barra"><a class="b" href="#" aria-label="Volver a la lista">☰</a><select id="sel" class="campo" aria-label="Capítulo"></select></div>
  <div id="esc"><div id="marco"><canvas id="lz" width="1280" height="720"></canvas><div id="carga">Cargando…</div></div>
   <div class="tr"><button class="b" id="ant" aria-label="Viñeta anterior">◀</button><button class="b pri" id="play" aria-label="Reproducir">▶</button><button class="b" id="sig" aria-label="Viñeta siguiente">▶▏</button><input type="range" id="pos" min="0" max="1" value="0" aria-label="Posición"><span id="tm">0:00</span><button class="b" id="fs" aria-label="Pantalla completa">⛶</button></div></div>
+ <a id="ref" class="b pri" hidden></a>
  <div class="tabs"><button class="on" data-t="e">Escenas</button><button data-t="s">Voz y sonido</button><button data-t="d">Descargar</button></div>
  <section class="pan on" id="p-e"><div id="escs"></div></section>
  <section class="pan" id="p-s">
